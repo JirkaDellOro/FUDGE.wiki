@@ -1,0 +1,2 @@
+# Web Assembly
+https://dzone.com/articles/blazor-running-c-on-browser-using-web-assembly
