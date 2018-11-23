@@ -8,6 +8,11 @@ https://wiki.delphigl.com/index.php/Tutorial_WebGL
 # TypeScript
 https://www.typescriptlang.org/docs  
 https://blogs.msdn.microsoft.com/typescript/  
+https://www.npmjs.com/package/@types/webgl-ext  
+
+# Javascript
+https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame  
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Typed_arrays  
 
 # Web Assembly
 https://dzone.com/articles/blazor-running-c-on-browser-using-web-assembly
@@ -18,4 +23,12 @@ https://github.com/toji/gl-matrix
 https://blog.tojicode.com/2013/01/glmatrix-20-released.html  
 
 # Other Engines
-https://doc.babylonjs.com/
+https://doc.babylonjs.com/  
+http://awaystudios.com/labs/awayjs-examples/  
+https://grimoire.gl/guide/1_essentials/02_introduction.html  
+
+
+## Miscellaneous
+http://mobilehtml5.org/  
+https://www.html5rocks.com/en/tutorials/developertools/devtools-terminal/  
+
