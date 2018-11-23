@@ -6,7 +6,8 @@ https://doc.babylonjs.com/features/webgl2
 https://wiki.delphigl.com/index.php/Tutorial_WebGL  
 
 # TypeScript
-https://blogs.msdn.microsoft.com/typescript/2018/07/30/announcing-typescript-3-0/  
+https://www.typescriptlang.org/docs  
+https://blogs.msdn.microsoft.com/typescript/  
 
 # Web Assembly
 https://dzone.com/articles/blazor-running-c-on-browser-using-web-assembly
