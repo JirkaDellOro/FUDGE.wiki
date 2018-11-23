@@ -4,6 +4,7 @@ https://webgl2fundamentals.org/
 https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API  
 https://doc.babylonjs.com/features/webgl2  
 https://wiki.delphigl.com/index.php/Tutorial_WebGL  
+https://www.webgl-operate.org/  :+1:
 
 # TypeScript
 https://www.typescriptlang.org/docs  
@@ -26,6 +27,7 @@ https://blog.tojicode.com/2013/01/glmatrix-20-released.html
 https://doc.babylonjs.com/  
 http://awaystudios.com/labs/awayjs-examples/  
 https://grimoire.gl/guide/1_essentials/02_introduction.html  
+https://colorlib.com/wp/javascript-engines-for-building-games/  
 
 
 ## Miscellaneous
