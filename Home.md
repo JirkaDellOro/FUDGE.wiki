@@ -22,7 +22,7 @@ However, since most of the courses at HFU are focussed on practical experience a
   - difficult to handle with version control systems
   - geared towards player experience, good performance, speed and visual excellence
   - come with a lot of features rarely used in basic game design
-  - bloating project size, increasing learning efforts, impeding collaboration and comunication
+  - bloating project size, increasing learning efforts, impeding collaboration and communication
   - are frequently updated, thus creating incompatabilites and the need to spend time and efforts to keep up to date
   - are restricted in use by commercial interests and licensing
 - non commercial engines
@@ -36,9 +36,9 @@ However, since most of the courses at HFU are focussed on practical experience a
 - HTML, CSS, Javascript, TypeScript, Node.js, WebGL, JSON, NoSQL, WebAssembly, Electron, Cordova/PhoneGap
 
 # What are the main features of FUDGE?
-- visual scene-, mesh-, grafics- and animation-editor 
-- to quickly create assets and structures within one environment (expect sound)
-- thus flattening the learning curve for beginners while modelling the structures later enhanced by increasingly complex scripting
+- visual scene-, mesh-, graphics- and animation-editor 
+- to quickly create simple assets and structures within one environment (except sound)
+- thus flattening the learning curve for beginners by modelling the structures that are later enhanced by increasingly complex scripting
 - human readable document formats allow to examine and manipulate data structures
 - support version control, code reviews and communication amongst students, teachers, developers
 - no separation of runtime and designtime data, games run right out of the source-repository
