@@ -1,7 +1,4 @@
-# FUDGE
-### Furtwangen University Didactic Game Engine
-
-## What is FUDGE?
+# What is FUDGE?
 - A lightweight game engine and editor
 - for audiovisual 2D- and 3D-games
 - running on common desktop devices (Windows, Mac, Linux)
@@ -10,7 +7,7 @@
 - and for rapid prototyping in productive environments
 - deploying results to most common plattforms (desktop, mobile, web) and operating systems (Windows, Mac, Linux)
 
-## What is the motivation to create FUDGE?
+# What is the motivation to create FUDGE?
 - commercial game-engines 
   - mostly use proprietary data formats that are not human readable
   - difficult to handle with version control systems
@@ -25,11 +22,11 @@
   - thus requiring a steep learning curve and heavy coding from the start without visual feedback
 - making it difficult to use these engines for teaching in an academic environment
 
-## What is FUDGE based on?
+# What is FUDGE based on?
 - purely on modern technologies of development for the web
 - HTML, CSS, Javascript, TypeScript, Node.js, WebGL, JSON, NoSQL, WebAssembly, Electron, Cordova/PhoneGap
 
-## What are the main features of FUDGE?
+# What are the main features of FUDGE?
 - visual scene-, mesh-, grafics- and animation-editor 
 - to quickly create assets and structures within one environment (expect sound)
 - thus flattening the learning curve for beginners while modelling the structures later enhanced by increasingly complex scripting
@@ -37,8 +34,11 @@
 - support version control, code reviews and communication amongst students, teachers, developers
 - client- and server-components for network-gaming
 
-## What is FUDGE not?
+# What is FUDGE not?
 - highly performant, overpowered
 - frequently updated risking incompatabilites
 - safe, since code is completely open, even at runtime
 - competing with full fledged game engines
+
+# Why the name?
+- it's the akronym for **_F_**urtwangen **_U_**niversity **_D_**idactic _**G**_ame _**E**_ngine
