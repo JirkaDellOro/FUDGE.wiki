@@ -1,4 +1,7 @@
-Since 2010, courses for game design and development are being taught regularly at the faculty of Digital Media at the Hochschule Furtwangen University. 
+Since 2010, courses for game design and development are being taught regularly at the faculty of Digital Media at the Hochschule Furtwangen University. Besides environments like Unreal Engine, Phaser, Processing etc. and, for more advanced students, our inhouse-development [FUSEE](https://github.com/FUSEEProjectTeam/Fusee). the most prominent tools for setting up and programming the game mechanics have been  
+- Adobe Animate for 2D-Games, as it's been a standard tool for decades, 
+- and Unity for 3D-Games, which became very popular in the last few years  
+Both environments offer editors to visually setup scenes, create assets and attach scripts to objects in the game, making it easier for beginners to enter the realms of game development. 
 
 # What is FUDGE?
 - A lightweight open-source game engine and editor
