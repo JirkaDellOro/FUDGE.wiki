@@ -5,6 +5,7 @@ Since 2010, courses for game design and development are being taught regularly a
 - and Unity for 3D-Games, which became very popular since its first release in 2005
 
 Both environments offer editors to visually setup scenes, create assets and attach scripts to objects in the game, making it easier for beginners to enter the realms of game development.  
+
 However, since most of the courses at HFU are focussed on practical experience and exercises outside of the lectures and seminars, remote communication, reviews, exchange and examination over the internet is vital for successful didactics in these courses. Shortcomings of existing tools in this area inhibit their adoption in an acadmic environment for teaching and thus drive the creation of FUDGE. That's its main focus.  
 
 # What is FUDGE?
