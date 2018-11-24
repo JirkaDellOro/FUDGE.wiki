@@ -46,7 +46,7 @@ However, since most of the courses at HFU are focussed on practical experience a
 
 # What is FUDGE not?
 - highly performant, overpowered
-- frequently updated risking incompatabilites
+- frequently updated, risking incompatabilites
 - safe, since code is completely open, even at runtime
 - competing with full fledged game engines
 
