@@ -1,11 +1,11 @@
-# Background
-Since 2010, courses for game design and development are being taught regularly at the faculty of Digital Media at the Hochschule Furtwangen University in the Black Forest, Germany. Besides environments like Unreal Engine, Phaser, Processing etc. and, for more advanced students, our inhouse-development [FUSEE](https://github.com/FUSEEProjectTeam/Fusee), the most prominent tools for setting up and programming the game mechanics have been  
+# Why bother?
+Since 2010, courses for game design and development are being taught regularly at the faculty of Digital Media at the Hochschule Furtwangen University in the Black Forest, Germany. Besides development environments like Unreal Engine, Phaser, Processing etc. and, for more advanced students, our inhouse-development [FUSEE](https://github.com/FUSEEProjectTeam/Fusee), the most prominent tools for setting up and programming the game mechanics have been  
 
 - Adobe Animate for 2D-Games, as it's been a standard tool for decades, 
 - and Unity for 3D-Games, which became very popular in the last few years  
 
 Both environments offer editors to visually setup scenes, create assets and attach scripts to objects in the game, making it easier for beginners to enter the realms of game development.  
-Most of the courses are focussed on practical experience and exersizes outside of the lectures at the university, so remote communication, reviews, exchange and examination over the internet is vital for successful didactics in these courses. Shortcomings of existing tools in this area inhibit their adoption in an acadmic environment for teaching and  thus drive the creation of FUDGE.  
+However, since most of the courses are focussed on practical experience and exersizes outside of the lectures at the university, remote communication, reviews, exchange and examination over the internet is vital for successful didactics in these courses. Shortcomings of existing tools in this area inhibit their adoption in an acadmic environment for teaching and thus drive the creation of FUDGE.  
 
 # What is FUDGE?
 - A lightweight open-source game engine and editor
