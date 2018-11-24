@@ -1,1 +1,44 @@
-Welcome to the FUDGE wiki!
+# FUDGE
+### Furtwangen University Didactic Game Engine
+
+## What is FUDGE?
+- A lightweight game engine and editor
+- for audiovisual 2D- and 3D-games
+- running on common desktop devices (Windows, Mac, Linux)
+- for use in academic environment
+- to teach students how to create digital games and interactive application
+- and for rapid prototyping in productive environments
+- deploying results to most common plattforms (desktop, mobile, web) and operating systems (Windows, Mac, Linux)
+
+## What is the motivation to create FUDGE?
+- commercial game-engines 
+  - mostly use proprietary data formats that are not human readable
+  - difficult to handle with version control systems
+  - geared towards player experience, good performance, speed and visual excellence
+  - come with a lot of features rarely used in basic game design
+  - bloating project size, increasing learning efforts, impeding collaboration and comunication
+  - are frequently updated, thus creating incompatabilites and the need to spend time and efforts to keep up to date
+  - are restricted in use by commercial interests and licensing
+- non commercial engines
+  - don't come with elaborated and integrated editors
+  - mostly use deep class hierarchies instead of COI (composition over inheritance)
+  - thus requiring a steep learning curve and heavy coding from the start without visual feedback
+- making it difficult to use these engines for teaching in an academic environment
+
+## What is FUDGE based on?
+- purely on modern technologies of development for the web
+- HTML, CSS, Javascript, TypeScript, Node.js, WebGL, JSON, NoSQL, WebAssembly, Electron, Cordova/PhoneGap
+
+## What are the main features of FUDGE?
+- visual scene-, mesh-, grafics- and animation-editor 
+- to quickly create assets and structures within one environment (expect sound)
+- thus flattening the learning curve for beginners while modelling the structures later enhanced by increasingly complex scripting
+- human readable document formats allow to examine and manipulate data structures
+- support version control, code reviews and communication amongst students, teachers, developers
+- client- and server-components for network-gaming
+
+## What is FUDGE not?
+- highly performant, overpowered
+- frequently updated risking incompatabilites
+- safe, since code is completely open, even at runtime
+- competing with full fledged game engines
