@@ -1,9 +1,9 @@
 # What is FUDGE?
-- A lightweight game engine and editor
+- A lightweight open-source game engine and editor
 - for audiovisual 2D- and 3D-games
 - running on common desktop devices (Windows, Mac, Linux)
 - for use in academic environment
-- to teach students how to create digital games and interactive application
+- to teach students how to create digital games and interactive applications
 - and for rapid prototyping in productive environments
 - deploying results to most common plattforms (desktop, mobile, web) and operating systems (Windows, Mac, Linux)
 
@@ -40,5 +40,5 @@
 - safe, since code is completely open, even at runtime
 - competing with full fledged game engines
 
-# Why the name?
+# Why the name FUDGE?
 - it's the akronym for **F**urtwangen **U**niversity **D**idactic **G**ame **E**ngine
