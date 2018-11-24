@@ -41,6 +41,7 @@ However, since most of the courses are focussed on practical experience and exer
 - thus flattening the learning curve for beginners while modelling the structures later enhanced by increasingly complex scripting
 - human readable document formats allow to examine and manipulate data structures
 - support version control, code reviews and communication amongst students, teachers, developers
+- no separation of runtime and designtime data, games run right out of the source-repository
 - client- and server-components for network-gaming
 
 # What is FUDGE not?
