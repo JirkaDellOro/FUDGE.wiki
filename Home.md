@@ -1,3 +1,5 @@
+Since 2010, courses for game design and development are being taught regularly at the faculty of Digital Media at the Hochschule Furtwangen University. 
+
 # What is FUDGE?
 - A lightweight open-source game engine and editor
 - for audiovisual 2D- and 3D-games
