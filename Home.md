@@ -16,7 +16,7 @@ However, since most of the courses are focussed on practical experience and exer
 - and for rapid prototyping in productive environments
 - deploying results to most common plattforms (desktop, mobile, web) and operating systems (Windows, Mac, Linux)
 
-# What is the motivation to create FUDGE?
+# Aren't there better alternatives to FUDGE?
 - commercial game-engines 
   - mostly use proprietary data formats that are not human readable
   - difficult to handle with version control systems
