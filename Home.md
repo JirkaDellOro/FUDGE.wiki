@@ -41,4 +41,4 @@
 - competing with full fledged game engines
 
 # Why the name?
-- it's the akronym for **F**_urtwangen **U**_niversity **D**_idactic **G**_ame **E**_ngine
+- it's the akronym for **F**urtwangen **U**niversity **D**idactic **G**ame **E**ngine
