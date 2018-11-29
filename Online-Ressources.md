@@ -5,6 +5,12 @@ https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API
 https://doc.babylonjs.com/features/webgl2  
 https://wiki.delphigl.com/index.php/Tutorial_WebGL  
 https://www.webgl-operate.org/  :+1:  
+
+# WebXR und ARCore
+https://immersive-web.github.io/webxr/
+https://immersive-web.github.io/webxr-reference/webxr-device-api/
+https://developers.google.com/web/updates/2018/06/ar-for-the-web
+https://codelabs.developers.google.com/codelabs/ar-with-webxr/#0
  
 # TypeScript
 https://www.typescriptlang.org/docs  
