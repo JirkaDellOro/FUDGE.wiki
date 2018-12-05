@@ -17,3 +17,4 @@ Teacher Head|Designs and gives courses that must be supported by Fudge
 Developer Core Team|Creator of Fudge itself or parts thereof. Usually a more experienced student, in some cases working on a bachelor or master thesis
 Developer Community|Fudge is supposed to become an open source project. Means for contribution must be provided to developers from a community
 User Community|Everybody should be able to use Fudge to create games and interactive applications, even in a professional environment e.g. for prototyping
+Player|This is the least important of the significant actors. Of course, Fudge games must be playable. But user experience is not the focus
