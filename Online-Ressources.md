@@ -20,6 +20,7 @@ https://www.npmjs.com/package/@types/webgl-ext
 # Javascript
 https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame  
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Typed_arrays  
+https://tc39.github.io/ecma262/  
 
 # Web Assembly
 https://dzone.com/articles/blazor-running-c-on-browser-using-web-assembly
