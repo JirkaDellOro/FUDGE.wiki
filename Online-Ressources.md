@@ -22,6 +22,13 @@ https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Typed_arrays  
 https://tc39.github.io/ecma262/  
 
+# Documentation
+https://github.com/remojansen/TsUML  
+https://www.npmjs.com/package/node-plantuml  
+https://typedoc.org/  
+https://github.com/Microsoft/tsdoc  
+https://compodoc.github.io/compodoc/  
+
 # Web Assembly
 https://dzone.com/articles/blazor-running-c-on-browser-using-web-assembly
 
@@ -38,7 +45,7 @@ https://grimoire.gl/guide/1_essentials/02_introduction.html
 https://colorlib.com/wp/javascript-engines-for-building-games/  
 
 
-## Miscellaneous
+# Miscellaneous
 http://mobilehtml5.org/  
 https://www.html5rocks.com/en/tutorials/developertools/devtools-terminal/  
 
