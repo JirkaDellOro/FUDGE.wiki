@@ -52,4 +52,4 @@ However, since most of the courses at HFU focus on practical experience and exer
 - competing with full fledged game engines
 
 # Why the name FUDGE?
-- it's the acronym for **F**urtwangen **U**niversity **D**idactic **G**ame **E**ngine
+- it's the acronym for **F**urtwangen **U**niversity **D**idactic **G**ame **E**ditor
