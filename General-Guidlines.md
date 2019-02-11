@@ -11,4 +11,7 @@ When coding, each team member creates a branch for new implemenations to develop
 # Coding Style
 # Test Driven Development
 # Integrated Help System
+- Hover, F1+Hover, F1+Click  
+- Interactive Tutorials! -> System may later be used for educational software/games
+- Screencasts 
 # User Interface
