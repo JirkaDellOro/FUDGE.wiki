@@ -3,7 +3,8 @@ While FUDGE may additionally become an editor for didactic games at a later stag
 # Runtime and Compiletime Performance
 A FUDGE project runs directly in the browser without further compilation, except of the compilations that happen on the fly during design time such as TypeScript compilation. For other plattforms such as native desktop or native mobile, packaging and further compilation may be required and is acceptable. Its also acceptable to offer special tools to process or compile data for optimization in order to gain performance or reduce loading sizes at runtime.
 # Design
-The development of FUDGE strictly follows the best practices of softwaredesign and -engineering. The design is done using UML prior to coding and other activities. The resulting diagrams are made available to the team, discussed and improved as applicable before implementation of any code.  
+The development of FUDGE strictly follows the best practices of softwaredesign and -engineering. The team designs the development using UML and Scribbles prior to coding and other activities. The resulting design documentation is available to the team at all times, discussed and improved as applicable before implementation of any code.  
 # Version Control and Collaboration
+FUDGE is hosted on Github. All documents must be shared through this platform, other platforms or email must not be used. The team, if not present in the same room, communicates mainly via Github-issues. At all meetings, the team writes protocols and uploads them to the [Design/Logs](https://github.com/JirkaDellOro/FUDGE/tree/master/Design/Logs) folder. The filenames of those protocols must start with the date in the form yymmdd and must be reflected and made available through links in the readme-file of the folder.
 # Code Documentation
 # Coding Style
