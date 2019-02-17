@@ -32,6 +32,15 @@ https://compodoc.github.io/compodoc/
 # Web Assembly
 https://dzone.com/articles/blazor-running-c-on-browser-using-web-assembly
 
+# Optimization
+http://buildnewgames.com/garbage-collector-friendly-code/  
+https://blog.tojicode.com/2012/03/javascript-memory-optimization-and.html  
+https://developer.mozilla.org/es/docs/Web/API/WebGL_API/WebGL_best_practices  
+https://stackoverflow.com/questions/17382321/requestanimationframe-garbage-collection  
+https://www.smashingmagazine.com/2012/11/writing-fast-memory-efficient-javascript/  
+https://trackjs.com/blog/monitoring-javascript-memory/  
+
+
 # General
 http://wiki.ktxsoftware.com/  
 https://github.com/toji/gl-matrix  
