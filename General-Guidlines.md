@@ -15,4 +15,10 @@ When coding, each team member creates a branch for new implemenations to develop
 - Interactive Tutorials! -> System may later be used for educational software/games
 - Screencasts 
 # User Interface
+- variable screen layout
+- dockable windows
+- pure HTML/CSS + Angular or similar etc.
+- UI-creation from and for sripts (see Unity-Inspector)
+- support Help System
+ 
 # Serialization
