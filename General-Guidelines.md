@@ -17,8 +17,20 @@ When coding, each team member creates a branch for new implemenations to develop
 # User Interface
 - variable screen layout
 - dockable windows
-- pure HTML/CSS + Angular or similar etc.
+- pure HTML/CSS/TS + Angular or similar etc.
 - UI-creation from and for sripts (see Unity-Inspector)
 - support Help System
- 
+- only standard elements like text-fields, steppers, checkboxes, sliders etc.
+- support skins and a well design system for storing and exchanging them
+- components 
+  - bring their individual interfaces for the editor
+  - script-interfaces can be designed by the script developer
+  - may invoke an extra editor window for complex manipulation e.g. animation, drawing
+- text
+  - may not be literaly defined in code but referenced (except console.logging)
+  - must be defined in external files, preferrably in JSON-Format 
+- gizmos, icons, 3d-icons in the 3d-sceneview
+- renders
+  - as overlay
+  - or within the scene, supporting full interactivity
 # Serialization
