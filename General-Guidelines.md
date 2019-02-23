@@ -35,6 +35,7 @@ When coding, each team member creates a branch for new implemenations to develop
   - or within the scene, supporting full interactivity
 # Serialization
 # Time
-In order to control time, all timing is based on a special Time class. So animations, timed events and timebased behaviour can be slowed down or sped up at will.  
-Animation may be time or frame based. Framebased animation is important when prerendering 2D-spritesheets from vectoranimations. Framebased animation also allows for the synchronisation of animations in a parent-child-relationship. Users can choose between the animation types and enforce prerendering for optimization.
+In order to control time, all timing is based on a special time class. So animations, timed events and timebased behaviour can be slowed down or sped up at will.  
+Animation may be time or frame based. Framebased animation is important when prerendering 2D-spritesheets from vectoranimations. Framebased animation also allows for the synchronisation of animations in a parent-child-relationship. Users can choose between the animation types and enforce prerendering for optimization.  
+With this time class it is also possible to do postsimulations of presaved game sequences and watch them at different speeds or even stop them for further investigation and debugging.
 # Physics
