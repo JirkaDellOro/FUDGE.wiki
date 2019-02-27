@@ -28,6 +28,7 @@ https://www.npmjs.com/package/node-plantuml
 https://typedoc.org/  
 https://github.com/Microsoft/tsdoc  
 https://compodoc.github.io/compodoc/  
+https://www.youtube.com/watch?v=ZsHMHukIlJY  
 
 # Web Assembly
 https://dzone.com/articles/blazor-running-c-on-browser-using-web-assembly
