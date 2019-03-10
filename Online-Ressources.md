@@ -11,6 +11,10 @@ https://immersive-web.github.io/webxr/
 https://immersive-web.github.io/webxr-reference/webxr-device-api/    
 https://developers.google.com/web/updates/2018/06/ar-for-the-web   
 https://codelabs.developers.google.com/codelabs/ar-with-webxr/#0   
+
+# Shader
+https://thebookofshaders.com/  
+https://marketplace.visualstudio.com/items?itemName=slevesque.shader  
  
 # TypeScript
 https://www.typescriptlang.org/docs  
