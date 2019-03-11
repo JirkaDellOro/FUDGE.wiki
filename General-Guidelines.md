@@ -8,7 +8,9 @@ The development of FUDGE strictly follows the best practices of softwaredesign a
 FUDGE is hosted on Github. All documents must be shared through this platform, other platforms or email must not be used. The team, if not present in the same room, communicates mainly via Github-issues. At all meetings, the team writes protocols and uploads them to the [Design/Logs](https://github.com/JirkaDellOro/FUDGE/tree/master/Design/Logs) folder. The filenames of those protocols must start with the date in the form yymmdd and must be reflected and made available through links in the readme-file of the folder.  
 When coding, each team member creates a branch for new implemenations to develop and test separately without interfering with other team members. Once the code is in a desirable and stable state, it may be merged to the master branch during a team meeting. Thus, each team member can help to merge and immediately test the integration, especially with parts of FUDGE they consider to be affected or are specialized in.
 # Code Documentation
+Experimenting with TypeDoc. CompoDoc ist much bigger and slower, but may be better suited when using angular
 # Coding Style
+Private attributes: double underscore or other prefix? getter/setter with capital letters (C#-Style)?
 # Test Driven Development
 # Structure
 The directory- and file-structure is set up to enforce clearity and ease of use. Each class lives in a separate file. Files are grouped by focus/task/heritance in subdirectories. The FUDGE-Core, which is what's needed by a game at runtime, sits in a separate directory and has its individual namespace. So does the editor. An application using FUDGE is again separated. The reference-directive in tsconfig.json (TS Version > 3) makes it easy to adjust links. 
