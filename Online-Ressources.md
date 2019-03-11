@@ -6,6 +6,7 @@ https://doc.babylonjs.com/features/webgl2
 https://wiki.delphigl.com/index.php/Tutorial_WebGL  
 https://www.webgl-operate.org/  :+1:  
 http://benvanik.github.io/WebGL-Inspector/  
+https://www.khronos.org/webgl/wiki/Debugging
 
 # WebXR und ARCore
 https://immersive-web.github.io/webxr/   
