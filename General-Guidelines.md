@@ -10,6 +10,8 @@ When coding, each team member creates a branch for new implemenations to develop
 # Code Documentation
 # Coding Style
 # Test Driven Development
+# Structure
+The directory- and file-structure is set up to enforce clearity and ease of use. Each class lives in a separate file. Files are grouped by focus/task/heritance in subdirectories. The FUDGE-Core, which is what's needed by a game at runtime, sits in a separate directory and has its individual namespace. So does the editor. An application using FUDGE is again separated. The reference-directive in tsconfig.json (TS Version > 3) makes it easy to adjust links. 
 # Integrated Help System
 - Hover, F1+Hover, F1+Click  
 - Interactive Tutorials! -> System may later be used for educational software/games
