@@ -29,6 +29,9 @@ https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Typed_arrays  
 https://tc39.github.io/ecma262/  
 
+#Debugging
+https://dev.to/shoupn/debugging-typescript-using-vscode-and-chrome-5am1  
+
 # Documentation
 https://github.com/remojansen/TsUML  
 https://www.npmjs.com/package/node-plantuml  
