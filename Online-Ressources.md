@@ -5,6 +5,7 @@ https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API
 https://doc.babylonjs.com/features/webgl2  
 https://wiki.delphigl.com/index.php/Tutorial_WebGL  
 https://www.webgl-operate.org/  :+1:  
+http://benvanik.github.io/WebGL-Inspector/  
 
 # WebXR und ARCore
 https://immersive-web.github.io/webxr/   
