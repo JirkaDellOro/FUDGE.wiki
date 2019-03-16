@@ -1,28 +1,38 @@
 # Self-explanatory
-The developers code must be self-explanatory. This requires the strict use of naming conventions. Use names, that clearly explain the activity or information addressed and don't be greedy with letters. Short names are allowed only in very small scopes or when their meaning is clear by convention, such as y for a vertical position.
+The developers code must be self-explanatory. This requires the strict use of naming conventions. Use names, that clearly explain the activity or information addressed and don't be greedy with letters. Short names are allowed only in very small scopes or when their meaning is clear by convention, such as `y` for a vertical position.
 # Explicity
-Strictly use explicit typing wherever possible. The type "any" is prohibited. Always end statements with semicolon.
+Strictly use explicit typing wherever possible. The type `any` is prohibited. Always end statements with semicolon.
 # Variables and functions
-The names of variables and functions must start lowercase and follow the camelCase notation, with uppercase letters indicating the start of a new part in a compound name such as "animalLion". The names of variables describe an information or an object. Names of functions and methods strictly describe activities e.g. calculateHorizontalPosition(...) or questions e.g. isHit()
+The names of variables and functions must start lowercase and follow the camelCase notation, with uppercase letters indicating the start of a new part in a compound name such as `animalLion`. The names of variables describe an information or an object. Names of functions and methods strictly describe activities e.g. `calculateHorizontalPosition(...)` or questions e.g. `isHit()`
 # Formal parameters
 Name formal parameters in a functions signature like variables, but prefix them with an underscore
 # Classes, interfaces and namespaces/modules
-Names of classes, interfaces and namespaces or modules start with an uppercase Letter and then follow the camelCase notation (PascalCase). The name describes exactly one object of that type, not an activity e.g. ObjectManager. 
+Names of classes, interfaces and namespaces or modules start with an uppercase Letter and then follow the camelCase notation (PascalCase). The name describes exactly one object of that type, not an activity e.g. `ObjectManager`. 
 # Enums
-The names of enumerations and their elements are written all uppercase, with underscores seperating parts of the name e.g. EVENT_TYPES.EXIT_FRAME
+The names of enumerations and their elements are written all uppercase, with underscores seperating parts of the name e.g. `EVENT_TYPES.EXIT_FRAME`
 # Literal strings
-Literal strings should be enclosed in double quotiation marks e.g. "Hello World!"
+Literal strings should be enclosed in double quotiation marks e.g. `"Hello World!"`
 # Comments
 Use comments sparsely! If you feel that some code needs commenting rethink it and the naming of its components. Remember that you need to maintain comments just as you need to maintain code. Otherwise comments are not only useless but obstructive. Comments are allowed in the following cases
 ## Separation
 Sections in code may circle around a specific aspect and can therefore be separated by comments. However, if that aspect justifies the creation of a class concerning it, this should be preferred
 ## TODO
-Mark unfinished business with a TODO comment. The IDE (-Plugins) can find, list and highlight those comments
+Mark unfinished business with a `TODO` comment. The IDE (-Plugins) can find, list and highlight those comments
 ## Generation of documentation
 This is required. TS-Doc comments must be inserted before each namespace class, interface, enum and public method and kept up to date. Use /**
+## Juridical
+Comments about licensing or links to sources used etc.
 # Avoid ambiguities
-Bad example from the DOM-API: getElementById(...) vs getElementsByTagName(...). Only the little "s" in the middle indicates that one returns a collection, not a single element. Better: getElementCollectionByTagName(...). However, in getElements(...), the "s" is clearly visible. 
+Bad example from the DOM-API: `getElementById(...)` vs `getElementsByTagName(...)`. Only the little `s` in the middle indicates that one returns a collection, not a single element. Better: getElementCollectionByTagName(...)``. However, in `getElements(...)`, the `s` is clearly visible. 
 # Prefixes
 Some prefixes may be helpful for finding names for variables
-- **n** as in nObjects indicates "the number of"
-- **i** as in iObject indicates an index
+- `n` as in `nObjects` indicates "the number of"
+- `i` as in `iObject` indicates an index
+# Hide internal structure
+A developer using a class should not be forced to learn its internal structure first, but must be enabled to intuitively work with it. This rule has some consequences on how to implement such a class.
+- mostly, all attributes should be private or protected.
+- don't implement getter and setter just to alter or retrieve those attributes. If necessary, make them public.
+- however, if an attribute is not entirely intuitive like `color`, it should not be revealed at, since the valid manipulation would require knowledge of internals. Instead, provide functions that describe a desired effect, so that the user can write for example `Motor.start()` instead of `Motor.running = true` 
+- 
+
+The names of the methods should describe an activity that t
