@@ -12,8 +12,10 @@ Names of classes, interfaces and namespaces or modules start with an uppercase L
 The names of enumerations and their elements are written all uppercase, with underscores seperating parts of the name e.g. EVENT_TYPES.EXIT_FRAME
 # Literal strings
 Literal strings should be enclosed in double quotiation marks e.g. "Hello World!"
-# Comments🤣
-Use comments sparsely! If you feel that some code needs commenting rethink 
+# Comments
+Use comments sparsely! If you feel that some code needs commenting rethink it and the naming.
+
+
 Use JSDoc-Format for reuse in other programs
 Kommentare werden eingesetzt, um Programmteile abzugrenzen und die Verständlichkeit zu erhöhen. Programmteile, die von anderen Skripts genutzt werden sollen, werden im JSDoc-Format kommentiert 
 (/** … */)
