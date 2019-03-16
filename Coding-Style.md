@@ -39,9 +39,6 @@ A developer using a class should not be forced to learn its internal structure f
 - however, if an attribute is not entirely intuitive like `color`, it should not be revealed at, since the valid manipulation would require knowledge of internals. Instead, provide functions that describe a desired effect, so that the user can write for example `Motor.start()` instead of `Motor.running = true` 
 - Using a setter or getter must not have sideffects, a user will not expect anything other than setting or retrieving a value. Use a function instead implies that there maybe more complex things happening in the background. Compare `oject.x = 10` to `object.setHorizontalPosition(10)`
 
-# Magic numbers
-Are simply disallowed. Never use a literal value in a function call when its meaning is not extremely obvious (e.g. `Math.pow(x, 5)` to retrieve x to the power of 5). In all other cases, define a variable with a explanatory name and assign the literal value to it. This way, there is a value and a meaning to it, and its value can be changed in a single place.
-
 # Structure
 ## Size
 A function should not consist of more than 20 lines of code. If possible, split it up into smaller functions each of which has an explanatory name. This way, the calling function consists of multiple calls that are easy to read and interpret, and the concerns are distributed to smaller functions with the same qualities.
@@ -60,6 +57,8 @@ Strictly use explicit typing wherever possible. The type `any` is prohibited.
 Always end statements with semicolon.
 ## Literal strings
 Literal strings should be enclosed in double quotiation marks e.g. `"Hello World!"`
+## Magic numbers
+Are simply disallowed. Never use a literal value in a function call when its meaning is not extremely obvious (e.g. `Math.pow(x, 5)` to retrieve x to the power of 5). In all other cases, define a variable with a explanatory name and assign the literal value to it. This way, there is a value and a meaning to it, and its value can be changed in a single place.
 ## Files
 Use one file per class. Interfaces may be compiled with using classes. Use PascalCase for filenames, exactly the same name as the classes.
 ## Additional reading
