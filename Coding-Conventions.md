@@ -47,14 +47,12 @@ Also, watch out for the size of classes, beware of monsters! Keep the number of 
 # Separation of Concerns
 One function/method should care only about one concern and do this well
 # Indentation Depth
-max 2
-use early outs
-throw exceptions
+A function should not indent more than two levels. Use return statements not only at the end, but so called "early outs" and throw exceptions to keep indentation level low.
 # Top Down
-# One file per class
-# File names
-
-# additional reading
+Order functions and methods in such a way, that the call sits above the called function in code. Reading from top to bottom, the code displays the hierarchy of calls making it possible to understand the overall structure first before diving into the details.
+# Files
+Use one file per class. Interfaces may be compiled with using classes. Use PascalCase for filenames, exactly the same name as the classes.
+# Additional reading
 https://github.com/basarat/typescript-book/blob/master/docs/styleguide/styleguide.md  
 https://github.com/Platypi/style_typescript  
 https://github.com/excelmicro/typescript
