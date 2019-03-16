@@ -10,23 +10,25 @@ Name formal parameters in a functions signature like variables, but prefix them 
 Names of classes, interfaces and namespaces or modules start with an uppercase Letter and then follow the camelCase notation (PascalCase). The name describes exactly one object of that type, not an activity e.g. `ObjectManager`. 
 ## Enums
 The names of enumerations and their elements are written all uppercase, with underscores seperating parts of the name e.g. `EVENT_TYPES.EXIT_FRAME`
-# Avoid ambiguities
+## Avoid ambiguities
 Bad example from the DOM-API: `getElementById(...)` vs `getElementsByTagName(...)`. Only the little `s` in the middle indicates that one returns a collection, not a single element. Better: getElementCollectionByTagName(...)``. However, in `getElements(...)`, the `s` is clearly visible. 
-# Prefixes
+## Prefixes
 Some prefixes may be helpful for finding names for variables
 - `n` as in `nObjects` indicates "the number of"
 - `i` as in `iObject` indicates an index
 - `x`, `y`, `z` as in `xPos` indicates an direction or dimension
 - `min`, `max` as in `maxHeight` indicates boundaries
 - `pos`, `rot` as in `rotCube` indicate a position or rotation 
-# Use context and reduce redundancy
+## Use context and reduce redundancy
 For example, `state` may have different meaning depending on the context. `Machine.state` indicates something different than `Address.state`. However, it is redundant to write `Machine.stateTheMachineOperatesIn` or `Address.stateAsThePoliticalEntity`, since the context is provided already by the namespaces. Use this instead of implementing redundancies.
 
-# öknasövknasdv
+# Miscellaneous
 
-# Explicity
-Strictly use explicit typing wherever possible. The type `any` is prohibited. Always end statements with semicolon.
-# Literal strings
+## Explicit types
+Strictly use explicit typing wherever possible. The type `any` is prohibited. 
+## Semicolons
+Always end statements with semicolon.
+## Literal strings
 Literal strings should be enclosed in double quotiation marks e.g. `"Hello World!"`
 # Comments
 Use comments sparsely! If you feel that some code needs commenting rethink it and the naming of its components. Remember that you need to maintain comments just as you need to maintain code. Otherwise comments are not only useless but obstructive. Comments are allowed in the following cases
