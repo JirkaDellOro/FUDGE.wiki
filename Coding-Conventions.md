@@ -33,6 +33,8 @@ A developer using a class should not be forced to learn its internal structure f
 - mostly, all attributes should be private or protected.
 - don't implement getter and setter just to alter or retrieve those attributes. If necessary, make them public.
 - however, if an attribute is not entirely intuitive like `color`, it should not be revealed at, since the valid manipulation would require knowledge of internals. Instead, provide functions that describe a desired effect, so that the user can write for example `Motor.start()` instead of `Motor.running = true` 
-- Using a setter or getter must not have sideffects, a user will not expect anything other than setting or retrieving a value. Use a function instead implies, that there maybe more complex things happening in the background. Compare `oject.x = 10` to `object.setHorizontalPosition(10)`
-
-The names of the methods should describe an activity that t
+- Using a setter or getter must not have sideffects, a user will not expect anything other than setting or retrieving a value. Use a function instead implies that there maybe more complex things happening in the background. Compare `oject.x = 10` to `object.setHorizontalPosition(10)`
+# Use context and reduce redundancy
+For example, `state` may have different meaning depending on the context. `Machine.state` indicates something different than `Address.state`. However, it is redundant to write `Machine.stateTheMachineOperatesIn` or `Address.stateAsThePoliticalEntity`, since the context is provided already by the namespaces. Use this instead of implementing redundancies.
+# Magic numbers
+Are simply disallowed. Never use a literal value in a function call when its meaning is not extremely obvious (e.g. `Math.pow(x, 5)` to retrieve x to the power of 5). In all other cases, define a variable with a explanatory name and assign the literal value to it. This way, there is a value and a meaning to it, and its value can be changed in a single place.
