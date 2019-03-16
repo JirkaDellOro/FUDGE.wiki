@@ -28,6 +28,9 @@ Bad example from the DOM-API: `getElementById(...)` vs `getElementsByTagName(...
 Some prefixes may be helpful for finding names for variables
 - `n` as in `nObjects` indicates "the number of"
 - `i` as in `iObject` indicates an index
+- `x`, `y`, `z` as in `xPos` indicates an direction or dimension
+- `min`, `max` as in `maxHeight` indicates boundaries
+- `pos`, `rot` as in `rotCube` indicate a position or rotation 
 # Hide internal structure
 A developer using a class should not be forced to learn its internal structure first, but must be enabled to intuitively work with it. This rule has some consequences on the design of such a class.
 - mostly, all attributes should be private or protected.
@@ -38,3 +41,22 @@ A developer using a class should not be forced to learn its internal structure f
 For example, `state` may have different meaning depending on the context. `Machine.state` indicates something different than `Address.state`. However, it is redundant to write `Machine.stateTheMachineOperatesIn` or `Address.stateAsThePoliticalEntity`, since the context is provided already by the namespaces. Use this instead of implementing redundancies.
 # Magic numbers
 Are simply disallowed. Never use a literal value in a function call when its meaning is not extremely obvious (e.g. `Math.pow(x, 5)` to retrieve x to the power of 5). In all other cases, define a variable with a explanatory name and assign the literal value to it. This way, there is a value and a meaning to it, and its value can be changed in a single place.
+# Size
+A function should not consist of more than 20 lines of code. If possible, split it up into smaller functions each of which has an explanatory name. This way, the calling function consists of multiple calls that are easy to read and interpret, and the concerns are distributed to smaller functions with the same qualities.
+Also, watch out for the size of classes, beware of monsters! Keep the number of attributes low
+# Separation of Concerns
+One function/method should care only about one concern and do this well
+# Indentation Depth
+max 2
+use early outs
+throw exceptions
+# Top Down
+# One file per class
+# File names
+
+# additional reading
+https://github.com/basarat/typescript-book/blob/master/docs/styleguide/styleguide.md  
+https://github.com/Platypi/style_typescript  
+
+
+
