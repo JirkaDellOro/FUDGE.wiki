@@ -29,10 +29,10 @@ Some prefixes may be helpful for finding names for variables
 - `n` as in `nObjects` indicates "the number of"
 - `i` as in `iObject` indicates an index
 # Hide internal structure
-A developer using a class should not be forced to learn its internal structure first, but must be enabled to intuitively work with it. This rule has some consequences on how to implement such a class.
+A developer using a class should not be forced to learn its internal structure first, but must be enabled to intuitively work with it. This rule has some consequences on the design of such a class.
 - mostly, all attributes should be private or protected.
 - don't implement getter and setter just to alter or retrieve those attributes. If necessary, make them public.
 - however, if an attribute is not entirely intuitive like `color`, it should not be revealed at, since the valid manipulation would require knowledge of internals. Instead, provide functions that describe a desired effect, so that the user can write for example `Motor.start()` instead of `Motor.running = true` 
-- 
+- Using a setter or getter must not have sideffects, a user will not expect anything other than setting or retrieving a value. Use a function instead implies, that there maybe more complex things happening in the background. Compare `oject.x = 10` to `object.setHorizontalPosition(10)`
 
 The names of the methods should describe an activity that t
