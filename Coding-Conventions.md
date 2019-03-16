@@ -13,9 +13,10 @@ The names of enumerations and their elements are written all uppercase, with und
 # Literal strings
 Literal strings should be enclosed in double quotiation marks e.g. "Hello World!"
 # Comments
-Use comments sparsely! If you feel that some code needs commenting rethink it and the naming.
-
-
-Use JSDoc-Format for reuse in other programs
-Kommentare werden eingesetzt, um Programmteile abzugrenzen und die Verständlichkeit zu erhöhen. Programmteile, die von anderen Skripts genutzt werden sollen, werden im JSDoc-Format kommentiert 
-(/** … */)
+Use comments sparsely! If you feel that some code needs commenting rethink it and the naming of its components. Remember that you need to maintain comments just as you need to maintain code. Otherwise comments are not only useless but obstructive. Comments are allowed in the following cases
+## Separation
+Sections in code may circle around a specific aspect and can therefore be separated by comments. However, if that aspect justifies the creation of a class concerning it, this should be preferred
+## TODO
+Mark unfinished business with a TODO comment. The IDE (-Plugins) can find, list and highlight those comments
+## Generation of documentation
+This is required. TS-Doc comments must be inserted before each namespace class, interface, enum and public method and kept up to date. Use /**
