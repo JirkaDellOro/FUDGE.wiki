@@ -57,6 +57,7 @@ throw exceptions
 # additional reading
 https://github.com/basarat/typescript-book/blob/master/docs/styleguide/styleguide.md  
 https://github.com/Platypi/style_typescript  
+https://github.com/excelmicro/typescript
 
 
 
