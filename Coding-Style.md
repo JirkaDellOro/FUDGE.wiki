@@ -13,7 +13,7 @@ The names of enumerations and their elements are written all uppercase, with und
 Bad example from the DOM-API: `getElementById(...)` vs `getElementsByTagName(...)`. Only the little `s` in the middle indicates that one returns a collection, not a single element. Better: getElementCollectionByTagName(...)``. However, in `getElements(...)`, the `s` is clearly visible. 
 ## Prefixes
 Some prefixes may be helpful for finding names for variables, use is encouraged
-|Prefix|Example|Meaning|
+| Prefix | Example | Meaning |
 | --- | --- | --- |
 a|b|c
 - `n` as in `nObjects` indicates "the number of"
