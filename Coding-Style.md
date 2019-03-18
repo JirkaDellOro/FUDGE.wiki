@@ -25,6 +25,7 @@ Some prefixes may be helpful for finding names for variables, use is encouraged
 `shd`|`shdTexture`|a shader
 `mtr`|`mtrSoil`|a material
 `clr`|`clrRed`|a color
+`img`|`imgHouse`|an image
 ## Use context and reduce redundancy
 For example, `state` may have different meaning depending on the context. `Machine.state` indicates something different than `Address.state`. However, it is redundant to write `Machine.stateTheMachineOperatesIn` or `Address.stateAsThePoliticalEntity`, since the context is provided already by the namespaces. Use this instead of implementing redundancies.
 
