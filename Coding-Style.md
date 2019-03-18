@@ -23,7 +23,8 @@ Some prefixes may be helpful for finding names for variables, use is encouraged
 `pos`, `rot`|`rotCube`|a position or rotation 
 `cmp`|`cmpMaterial`|a component
 `shd`|`shdTexture`|a shader
-`mtr`|`mtrRed`|a material
+`mtr`|`mtrSoil`|a material
+`clr`|`clrRed`|a color
 ## Use context and reduce redundancy
 For example, `state` may have different meaning depending on the context. `Machine.state` indicates something different than `Address.state`. However, it is redundant to write `Machine.stateTheMachineOperatesIn` or `Address.stateAsThePoliticalEntity`, since the context is provided already by the namespaces. Use this instead of implementing redundancies.
 
