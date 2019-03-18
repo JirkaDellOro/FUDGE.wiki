@@ -12,18 +12,18 @@ The names of enumerations and their elements are written all uppercase, with und
 ## Avoid ambiguities
 Bad example from the DOM-API: `getElementById(...)` vs `getElementsByTagName(...)`. Only the little `s` in the middle indicates that one returns a collection, not a single element. Better: getElementCollectionByTagName(...)``. However, in `getElements(...)`, the `s` is clearly visible. 
 ## Prefixes
-Some prefixes may be helpful for finding names for variables, use is encouraged
-| Prefix | Example | Meaning |
-| --- | --- | --- |
-a|b|c
-- `n` as in `nObjects` indicates "the number of"
-- `i` as in `iObject` indicates an index
-- `x`, `y`, `z` as in `xPos` indicates an direction or dimension
-- `min`, `max` as in `maxHeight` indicates boundaries
-- `pos`, `rot` as in `rotCube` indicate a position or rotation 
-- `cmp`as in `cmpMaterial`indicates a component
-- `shd`as in `shdTexture`indicates a shader
-- `mtr`as in `mtrRed` indicates a material
+Some prefixes may be helpful for finding names for variables, use is encouraged  
+
+|Prefix|Example|Meaning|
+|---|---|---|
+`n`|`nObjects`|an amount
+`i`|`iObject`|an index
+`x`, `y`, `z`|`xPos`|a direction or dimension
+`min`, `max`|`maxHeight`|boundaries
+`pos`, `rot`|`rotCube`|a position or rotation 
+`cmp`|`cmpMaterial`|a component
+`shd`|`shdTexture`|a shader
+`mtr`|`mtrRed`|a material
 ## Use context and reduce redundancy
 For example, `state` may have different meaning depending on the context. `Machine.state` indicates something different than `Address.state`. However, it is redundant to write `Machine.stateTheMachineOperatesIn` or `Address.stateAsThePoliticalEntity`, since the context is provided already by the namespaces. Use this instead of implementing redundancies.
 
