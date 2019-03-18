@@ -14,7 +14,7 @@ Bad example from the DOM-API: `getElementById(...)` vs `getElementsByTagName(...
 ## Prefixes
 Some prefixes may be helpful for finding names for variables, use is encouraged
 |Prefix|Example|Meaning|
-|---|---|---|
+| --- | --- | --- |
 a|b|c
 - `n` as in `nObjects` indicates "the number of"
 - `i` as in `iObject` indicates an index
