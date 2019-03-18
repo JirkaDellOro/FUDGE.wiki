@@ -18,6 +18,9 @@ Some prefixes may be helpful for finding names for variables
 - `x`, `y`, `z` as in `xPos` indicates an direction or dimension
 - `min`, `max` as in `maxHeight` indicates boundaries
 - `pos`, `rot` as in `rotCube` indicate a position or rotation 
+- `cmp`as in `cmpMaterial`indicates a component
+- `shd`as in `shdTexture`indicates a shader
+- `mtr`as in `mtrRed` indicates a material
 ## Use context and reduce redundancy
 For example, `state` may have different meaning depending on the context. `Machine.state` indicates something different than `Address.state`. However, it is redundant to write `Machine.stateTheMachineOperatesIn` or `Address.stateAsThePoliticalEntity`, since the context is provided already by the namespaces. Use this instead of implementing redundancies.
 
