@@ -32,9 +32,9 @@ For example, `state` may have different meaning depending on the context. `Machi
 # Comments
 Use comments sparsely! If you feel that some code needs commenting rethink it and the naming of its components. Remember that you need to maintain comments just as you need to maintain code. Otherwise comments are not only useless but obstructive. Comments are allowed in the following cases
 ## Separation
-Regions in code may circle around a specific aspect and can therefore be separated by comments. However, if that aspect justifies the creation of a class concerning it, this should be preferred. To define a region use the following syntax in order to use the folding feature of editors
+Regions in code may circle around a specific aspect and can therefore be separated by comments. However, if that aspect justifies the creation of a class concerning it, this should be preferred. To define a region use the following syntax in order to use the folding feature of editors    
 `// #region NameOfTheRegion (and additional comment if necessary)`
-`// #endregion 
+`// #endregion`
 ## TODO
 Mark unfinished business with a `TODO` comment. The IDE (-Plugins) can find, list and highlight those comments
 ## Generation of documentation
