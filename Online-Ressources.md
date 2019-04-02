@@ -35,8 +35,8 @@ https://dev.to/shoupn/debugging-typescript-using-vscode-and-chrome-5am1
 # Documentation
 https://github.com/remojansen/TsUML 👎 (alphaversion using a webservice)
 https://www.npmjs.com/package/tplant 👍 (output plantuml-file, hopefully will support namespaces soon)
-https://www.npmjs.com/package/node-plantuml 👍 
-https://typedoc.org/  👍 
+https://www.npmjs.com/package/node-plantuml 👍  
+https://typedoc.org/  👍  
 https://github.com/Microsoft/tsdoc 👍 (standard definitions used by e.g. typedoc)  
 https://compodoc.github.io/compodoc/  (explicit for angular)
 https://www.youtube.com/watch?v=ZsHMHukIlJY  (interesting video on naming etc.)
