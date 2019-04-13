@@ -44,3 +44,5 @@ Animation may be time or frame based. Framebased animation is important when pre
 With this time class it is also possible to do postsimulations of presaved game sequences and watch them at different speeds or even stop them for further investigation and debugging.
 # Physics
 # Animation
+# Handling errors and exceptions
+Don't make the system too smart trying to help the user. Don't implement magic that takes care of things when the user apparently uses the system wrongly. Instead, make use of exceptions, use try/catch/finally and throw exceptions. Use the standard Javascript error objects as listed here https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error#Error_types
