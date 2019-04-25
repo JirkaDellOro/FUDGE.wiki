@@ -71,4 +71,5 @@ http://mobilehtml5.org/
 https://www.html5rocks.com/en/tutorials/developertools/devtools-terminal/  
 https://www.peterkroener.de/50-kleine-tipps-und-tricks-zu-den-chrome-developer-tools/  
 
-
+# Localization
+https://poeditor.com/
