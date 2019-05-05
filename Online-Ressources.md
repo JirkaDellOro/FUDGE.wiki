@@ -29,7 +29,7 @@ https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Typed_arrays  
 https://tc39.github.io/ecma262/  
 
-#Debugging
+# Debugging
 https://dev.to/shoupn/debugging-typescript-using-vscode-and-chrome-5am1  
 
 # Documentation
@@ -73,3 +73,10 @@ https://www.peterkroener.de/50-kleine-tipps-und-tricks-zu-den-chrome-developer-t
 
 # Localization
 https://poeditor.com/
+
+# Render HTML to Canvas
+https://github.com/tsayen/dom-to-image  
+http://html2canvas.hertzen.com/  
+https://github.com/brenden/node-webshot  
+https://stackoverflow.com/questions/10721884/render-html-to-an-image#46243263  
+
