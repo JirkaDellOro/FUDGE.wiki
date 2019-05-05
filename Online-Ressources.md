@@ -79,4 +79,4 @@ https://github.com/tsayen/dom-to-image
 http://html2canvas.hertzen.com/  
 https://github.com/brenden/node-webshot  
 https://stackoverflow.com/questions/10721884/render-html-to-an-image#46243263  
-
+https://cburgmer.github.io/rasterizeHTML.js/  
