@@ -80,3 +80,4 @@ http://html2canvas.hertzen.com/
 https://github.com/brenden/node-webshot  
 https://stackoverflow.com/questions/10721884/render-html-to-an-image#46243263  
 https://cburgmer.github.io/rasterizeHTML.js/  
+https://medium.com/webmr/dom-to-canvas-for-webxr-in-just-7-years-e032060437fb
