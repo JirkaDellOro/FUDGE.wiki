@@ -31,6 +31,7 @@ https://tc39.github.io/ecma262/
 
 # Debugging
 https://dev.to/shoupn/debugging-typescript-using-vscode-and-chrome-5am1  
+https://www.peterkroener.de/50-kleine-tipps-und-tricks-zu-den-chrome-developer-tools/  
 
 # Documentation
 https://github.com/remojansen/TsUML 👎 (alphaversion using a webservice)  
