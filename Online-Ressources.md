@@ -70,7 +70,8 @@ https://colorlib.com/wp/javascript-engines-for-building-games/
 # Miscellaneous
 http://mobilehtml5.org/  
 https://www.html5rocks.com/en/tutorials/developertools/devtools-terminal/  
-https://www.peterkroener.de/50-kleine-tipps-und-tricks-zu-den-chrome-developer-tools/  
+https://www.peterkroener.de/50-kleine-tipps-und-tricks-zu-den-chrome-developer-tools/   
+https://clara.io/
 
 # Localization
 https://poeditor.com/
@@ -81,4 +82,4 @@ http://html2canvas.hertzen.com/
 https://github.com/brenden/node-webshot  
 https://stackoverflow.com/questions/10721884/render-html-to-an-image#46243263  
 https://cburgmer.github.io/rasterizeHTML.js/  
-https://medium.com/webmr/dom-to-canvas-for-webxr-in-just-7-years-e032060437fb
+https://medium.com/webmr/dom-to-canvas-for-webxr-in-just-7-years-e032060437fb  
