@@ -10,7 +10,7 @@ Names of classes, interfaces and namespaces or modules start with an uppercase L
 ## Enums
 The names of enumerations and their elements are written all uppercase, with underscores seperating parts of the name e.g. `EVENT_TYPES.EXIT_FRAME`
 ## Avoid ambiguities
-Bad example from the DOM-API: `getElementById(...)` vs `getElementsByTagName(...)`. Only the little `s` in the middle indicates that one returns a collection, not a single element. Better: getElementCollectionByTagName(...)``. However, in `getElements(...)`, the `s` is clearly visible. 
+Bad example from the DOM-API: `getElementById(...)` vs `getElementsByTagName(...)`. Only the little `s` in the middle indicates that one returns a collection, not a single element. Better: `getElementCollectionByTagName(...)`. However, in `getElements(...)`, the `s` is clearly visible. 
 ## Prefixes
 Some prefixes may be helpful for finding names for variables, use is encouraged  
 
