@@ -7,7 +7,10 @@ https://wiki.delphigl.com/index.php/Tutorial_WebGL
 https://www.webgl-operate.org/  :+1:  
 http://benvanik.github.io/WebGL-Inspector/  
 https://www.khronos.org/webgl/wiki/Debugging  
-http://twgljs.org/
+http://twgljs.org/  
+https://learnopengl.com 👍  
+https://books.google.de/books?id=3c-jmWkLNwUC&printsec=frontcover&hl=de&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false   
+
 
 # WebXR und ARCore
 https://immersive-web.github.io/webxr/   
