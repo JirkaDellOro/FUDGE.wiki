@@ -9,6 +9,8 @@ Name formal parameters in a functions signature like variables, but prefix them 
 Names of classes, interfaces and namespaces or modules start with an uppercase Letter and then follow the camelCase notation (PascalCase). The name describes exactly one object of that type, not an activity e.g. `ObjectManager`. 
 ## Enums
 The names of enumerations and their elements are written all uppercase, with underscores seperating parts of the name e.g. `EVENT_TYPES.EXIT_FRAME`
+## Static stateless methods
+Static methods of a class, that do not alter any state, but solely create and return a value or object for further processing, may be named in such a way as to describe the returned value and be written all uppercase. Like an enum or a constant, they represent a value, but its calculated at runtime. For example `Vector3.Y(_scale: number)` returns a new Vector with the length of _scale pointing in direction y.
 ## Avoid ambiguities
 Bad example from the DOM-API: `getElementById(...)` vs `getElementsByTagName(...)`. Only the little `s` in the middle indicates that one returns a collection, not a single element. Better: `getElementCollectionByTagName(...)`. However, in `getElements(...)`, the `s` is clearly visible. 
 ## Prefixes
