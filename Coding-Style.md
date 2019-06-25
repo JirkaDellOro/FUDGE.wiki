@@ -10,7 +10,8 @@ Names of classes, interfaces and namespaces or modules start with an uppercase L
 ## Enums
 The names of enumerations and their elements are written all uppercase, with underscores seperating parts of the name e.g. `EVENT_TYPES.EXIT_FRAME`
 ## Static stateless methods
-Static methods of a class, that do not alter any state, but solely create and return a value or object for further processing, may be named in such a way as to describe the returned value and be written all uppercase. Like an enum or a constant, they represent a value, but its calculated at runtime. For example `Vector3.DIFFERENCE(_a: Vector3, _b: Vector3): Vector3` returns a new Vector calculated by subtracting vector _b from vector _a.
+Static methods of a class, that do not alter any state, but solely create and return a value or object for further processing, may be named in such a way as to describe the returned value and be written all uppercase. Like enumerations or constants, they represent values, but are calculating these at runtime. For example `Vector3.DIFFERENCE(_a: Vector3, _b: Vector3): Vector3` returns a new Vector calculated by subtracting vector `_b` from vector `_a`.  
+For comparison, the non-static method `Vector3.subtract(_subtrahend: Vector3): void` alters the vector it is called upon by subtracting the '_subtrahend' from it while not returning a value.
 ## Avoid ambiguities
 Bad example from the DOM-API: `getElementById(...)` vs `getElementsByTagName(...)`. Only the little `s` in the middle indicates that one returns a collection, not a single element. Better: `getElementCollectionByTagName(...)`. However, in `getElements(...)`, the `s` is clearly visible. 
 ## Prefixes
