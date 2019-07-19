@@ -86,3 +86,5 @@ https://github.com/brenden/node-webshot
 https://stackoverflow.com/questions/10721884/render-html-to-an-image#46243263  
 https://cburgmer.github.io/rasterizeHTML.js/  
 https://medium.com/webmr/dom-to-canvas-for-webxr-in-just-7-years-e032060437fb  
+https://pdfs.semanticscholar.org/8fe8/a6846710770c833699e92e0a87a66cf4b65e.pdf  
+
