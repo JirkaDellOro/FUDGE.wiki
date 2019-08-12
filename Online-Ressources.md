@@ -88,3 +88,6 @@ https://cburgmer.github.io/rasterizeHTML.js/
 https://medium.com/webmr/dom-to-canvas-for-webxr-in-just-7-years-e032060437fb  
 https://pdfs.semanticscholar.org/8fe8/a6846710770c833699e92e0a87a66cf4b65e.pdf  
 
+# Shields: 
+https://shields.io/  
+https://stackoverflow.com/questions/38985050/how-do-i-use-the-logo-option-in-shields-io-badges
