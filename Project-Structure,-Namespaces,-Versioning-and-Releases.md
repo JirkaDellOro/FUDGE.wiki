@@ -1,0 +1,120 @@
+# Structure
+## File Structure
+
+Foldernames must be capitalised.
+
+For filenames see the [Coding Style](https://github.com/JirkaDellOro/FUDGE/wiki/Coding-Style#files)
+
+Top-level folders are reserved for directly Fudge relevant things. Everything else belongs into the `Other` folder.
+
+Everything that is supposed to be bundled into a single .js file (e.g. everything inside one namespace) is to be put into the same top-level folder. Inside a top-level folder with Fudge sourcecode, there should be the folders `Build` and `Source`.  
+- `Source` holds the source code (.ts files), organised using sensible folder structures.
+- `Build` holds the compiled .js, .d.ts as well as .js.map file  
+
+There can be more folders used if needed.
+
+### Special folders  
+- `Test` contains Fudge tests, that check different aspects of the engine in an isolated environment. Check all of these before creating a release.  
+- `Documentation` contains everything that is part of the documentation, including the reference generated from jdoc.
+- `Examples` contains documented examples for users to work with and learn how to use Fudge.  
+- `Other` contains everything that doesn't belong into any of the other folders, such as log files, logos, isolated experiments that aren't reliable on Fudge code directly, etc. **May be deleted in the future!**
+
+```
+FUDGE
+├ Core
+│  ├ Build
+│  ├ Source
+│  │  ├ Component
+│  │  │  ├ ComponentAnimator.ts
+│  │  │  ├ ComponentTransform.ts
+│  │  │  └ ...
+│  │  └ ...
+│  └ ...
+├ UI
+│  ├ Build
+│  ├ Source
+│  └ ...
+├ Net
+│  ├ Build
+│  ├ Source
+│  └ ...
+├ Editor
+│  ├ Build
+│  ├ Source
+│  │  ├ EditorScene
+│  │  ├ EditorAnimation
+│  │  └ EditorSketch
+│  ├ Themes
+│  │  ├ Dark
+│  │  │  ├ CSS
+│  │  │  └ Images
+│  │  ├ Light
+│  │  └ ...
+│  └ Html
+├ Test
+├ Documentation
+│  ├ Reference
+│  ├ Tutorials
+│  └ ...
+├ Examples
+└ Other
+   ├ Experiments
+   ├ Design
+   └ ...
+```
+
+## Namespaces
+
+### `Fudge`
+The Core Mechanics, everything the average basic game needs. Includes, but is not limited to: Engine, Scenes, Rendering, Animations, Components, Lights, Meshes, Shaders, Textures, Transfer.  
+Needs to be included in the exported game for it to work.
+
+### `Fudge.Net`
+Networking Code. 
+Needs to be included in the exported game if used.
+
+### `Fudge.UI`
+Everything about UI. Used by the editors.
+Needs to be included in the exported game if used.
+
+### `Fudge.EditorScene`
+The Editor that makes Fudge an actual Editor and not only a library.  
+Is not needed in a finished game, only for the Fudge Editor.
+
+### `Fudge.EditorXXXX`
+All other Editors that tie into the Main Editor.
+The sourcecode must be inside the `Editor/Source/EditorXXXXX` folder.
+
+# Versioning and Releases
+
+![](https://img.shields.io/github/release/plagiatus/functionanalyser?color=A84B02&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAELUExURf%2F%2F%2F1gpBlkpBlkpCForCFosCVsrCVssCVstClwtClwuC10sCWE0FGI0EGM0EGQ4GmUvBmcxCWguBWgxCWowBmoxB2sxBmsxB2syCmszCWwyCGwzCWw0C20zCW0zCm00Cm40CW40Cm41C281Cm82DHM7EHVOM4Q9BoZkTIs9Ao0%2FA5JCBJlFA6VGAqZIAKZJAqdIAKdJBqdKAqdKA6dLAqdLA6hKAqhLAahLAqhLA6hMA6hMBKlLAalNBKlNCqlPDqpMAq1VGbRlLsV8O8WbaMyIR9OlcNXJwNmeYNy3ndzTzOHCrOOwc%2BS6gue8g%2Bm4fOvBievCievXyPLIj%2FPKkPTKkPfPlPnSmf3Tl6NLaSQAAAABdFJOUwBA5thmAAAAtUlEQVQYGU3BBztCARSA4Y%2FGaZgtQh1C2riFY2cVTRnx%2F3%2BJe1PP0%2Fsy5fMxbykkElplJh%2BWiUgBT3tBRPzP%2FRURWewAa%2BJ5%2F10WVxzY2IuKKywiUVUgMYqlA%2BIKpHPJDJAatFTjweC66uBzCyhmt3VqfFgCas3dA%2F233zTgxJyfHXVtVhpmQM3sqlHOZI8cM7sAusdmt2d28zQ0q7%2FhebzufTv1r9fLe2YeXs6tese80%2BoHE38XTxhxc%2Fi9LQAAAABJRU5ErkJggg%3D%3D)
+
+**Once the first version is released, the master branch should only ever be on the latest stable _release_!**
+
+## Development Branch
+
+Use different branches for developing/changing different aspects of the editor instead and merge and test on the `development` branch. Patch candidates may be released as an unstable version if necessary. It should be named `vX.Y.Z-pre1` etc. _These unstable releases are to be used sparingly._   
+Use [pull requests](https://help.github.com/en/articles/creating-a-pull-request) to request a merge into the development branch. If the admins approve of your change, it will be merged.
+
+## Release
+
+**Releases are to be performed exclusively by Admins!**
+
+If you're not familiar with MAJOR.MINOR.PATCH versioning, please [read this first](https://semver.org/). Fudge Versions are to be annotated with a leading `v`.
+
+On how to create a release, refer to [this](https://help.github.com/en/articles/creating-releases). Don't use git tags in this project, except for the automatically generated ones when creating a release. 
+
+
+### step by step
+
+1. make sure the version on the development branch is (as) bug free (as possible) and can be considered stable. Also see the `Test` folder.
+2. create an electron build of said version and test that again (don't commit).
+3. if it's still stable and builds without problems, merge it into the master branch.
+4. use the just merged commit to build a new electron app (don't commit!). Remember that there are other OS than just your own.  
+5. test that electron app again, just in case.  
+6. create a release as described [here](https://help.github.com/en/articles/creating-releases). Use the X.Y.Z Versioning. Version numbers are to be written with a leading `v`, e.g. `v1.0.4`. The name field is to be used to mirror the version name if no other name is applicable. The longer information field should be used to: 
+- Link to newly compiled javascript files, including d.ts files.  
+- Link to release-specific documentation
+- Provide changelogs
+- List fixed bugs
+7. Add the electron standalone build(s) as a downloadable file to the release and publish the release.  
