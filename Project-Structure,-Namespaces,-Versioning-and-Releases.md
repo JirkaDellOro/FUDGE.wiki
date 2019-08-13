@@ -91,12 +91,15 @@ The sourcecode must be inside the `Editor/Source/EditorXXXXX` folder.
 **Once the first version is released, the master branch should only ever be on the latest stable _release_!**
 
 If the user wants to use an older version of FUDGE, there will be a Webservice which will enable them to look for older FUDGE versions and provide them with the matching data. Every released version of FUDGE can be used to create games, but it is always recommended to use the latest version since it is probably the most stable.
-FUDGE will provide the user with a Webservice, which will update FUDGE to the latest version automatically. 
+FUDGE will provide the user with a Webservice, which will update the User Project to be compatible with the latest FUDGE version automatically.
 
 ## Packaging
 
-The users can choose to either include the FUDGE code in their game or to just set an online reference to it. 
-It is also possible for the user to always use the newest version of FUDGE in their game via using a progressive Webapp, which downloads the latest version when connected to the internet. The Wepapp will likely(?) use the Webservice provided to update FUDGE.
+A FUDGE user is provided with different ways to integrate the FUDGE package into their game 
+- A user can choose to include FUDGE directly from a local repository
+- You can also use an online reference to FUDGE 
+
+FUDGE also supports the use of games as a progressive Webapp, which then updates the used FUDGE version to the latest after an internet connection is provided. 
 
 ## Development Branch
 
