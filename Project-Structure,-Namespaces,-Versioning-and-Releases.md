@@ -15,8 +15,7 @@ There can be more folders used if needed.
 
 ### Special folders  
 - `Test` contains Fudge tests, that check different aspects of the engine in an isolated environment. Check all of these before creating a release.  
-- `Documentation` contains everything that is part of the documentation, including the reference generated from jdoc.
-- `Examples` contains documented examples for users to work with and learn how to use Fudge.  
+- `Documentation` contains everything that is part of the documentation, including the `Reference` generated from jdoc, `Tutorials` with accompanying `Examples` for users to work with and learn how to use Fudge.  
 - `Other` contains everything that doesn't belong into any of the other folders, such as log files, logos, isolated experiments that aren't reliable on Fudge code directly, etc. **May be deleted in the future!**
 
 ```
@@ -46,7 +45,7 @@ FUDGE
 │  │  └ EditorSketch
 │  ├ Themes
 │  │  ├ Dark
-│  │  │  ├ CSS
+│  │  │  ├ Css
 │  │  │  └ Images
 │  │  ├ Light
 │  │  └ ...
@@ -55,8 +54,8 @@ FUDGE
 ├ Documentation
 │  ├ Reference
 │  ├ Tutorials
+│  ├ Examples
 │  └ ...
-├ Examples
 └ Other
    ├ Experiments
    ├ Design
@@ -108,13 +107,14 @@ On how to create a release, refer to [this](https://help.github.com/en/articles/
 ### step by step
 
 1. make sure the version on the development branch is (as) bug free (as possible) and can be considered stable. Also see the `Test` folder.
-2. create an electron build of said version and test that again (don't commit).
-3. if it's still stable and builds without problems, merge it into the master branch.
-4. use the just merged commit to build a new electron app (don't commit!). Remember that there are other OS than just your own.  
-5. test that electron app again, just in case.  
-6. create a release as described [here](https://help.github.com/en/articles/creating-releases). Use the X.Y.Z Versioning. Version numbers are to be written with a leading `v`, e.g. `v1.0.4`. The name field is to be used to mirror the version name if no other name is applicable. The longer information field should be used to: 
+1. If something in the structure of the json files has changed, write a converter for the coming version from the currently latest version and add it to the webservice. 
+1. create an electron build of the new version and test that again (don't commit).
+1. if it's still stable and builds without problems, merge it into the master branch.
+1. use the just merged commit to build a new electron app (don't commit!). Remember that there are other OS than just your own.  
+1. test that electron app again, just in case.  
+1. create a release as described [here](https://help.github.com/en/articles/creating-releases). Use the X.Y.Z Versioning. Version numbers are to be written with a leading `v`, e.g. `v1.0.4`. The name field is to be used to mirror the version name if no other name is applicable. The longer information field should be used to: 
 - Link to newly compiled javascript files, including d.ts files.  
 - Link to release-specific documentation
 - Provide changelogs
 - List fixed bugs
-7. Add the electron standalone build(s) as a downloadable file to the release and publish the release.  
+8. Add the electron standalone build(s) as a downloadable file to the release and publish the release.  
