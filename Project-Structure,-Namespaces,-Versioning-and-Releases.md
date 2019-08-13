@@ -90,6 +90,14 @@ The sourcecode must be inside the `Editor/Source/EditorXXXXX` folder.
 
 **Once the first version is released, the master branch should only ever be on the latest stable _release_!**
 
+If the user wants to use an older version of FUDGE, there will be a Webservice which will enable them to look for older FUDGE versions and provide them with the matching data. Every released version of FUDGE can be used to create games, but it is always recommended to use the latest version since it is probably the most stable.
+FUDGE will provide the user with a Webservice, which will update FUDGE to the latest version automatically. 
+
+## Packaging
+
+The users can choose to either include the FUDGE code in their game or to just set an online reference to it. 
+It is also possible for the user to always use the newest version of FUDGE in their game via using a progressive Webapp, which downloads the latest version when connected to the internet. The Wepapp will likely(?) use the Webservice provided to update FUDGE.
+
 ## Development Branch
 
 Use different branches for developing/changing different aspects of the editor instead and merge and test on the `development` branch. Patch candidates may be released as an unstable version if necessary. It should be named `vX.Y.Z-pre1` etc. _These unstable releases are to be used sparingly._   
@@ -106,15 +114,16 @@ On how to create a release, refer to [this](https://help.github.com/en/articles/
 
 ### step by step
 
-1. make sure the version on the development branch is (as) bug free (as possible) and can be considered stable. Also see the `Test` folder.
+1. Make sure the version on the development branch is (as) bug free (as possible) and can be considered stable. Also see the `Test` folder.
 1. If something in the structure of the json files has changed, write a converter for the coming version from the currently latest version and add it to the webservice. 
-1. create an electron build of the new version and test that again (don't commit).
-1. if it's still stable and builds without problems, merge it into the master branch.
-1. use the just merged commit to build a new electron app (don't commit!). Remember that there are other OS than just your own.  
-1. test that electron app again, just in case.  
-1. create a release as described [here](https://help.github.com/en/articles/creating-releases). Use the X.Y.Z Versioning. Version numbers are to be written with a leading `v`, e.g. `v1.0.4`. The name field is to be used to mirror the version name if no other name is applicable. The longer information field should be used to: 
+1. Create an electron build of the new version and test that again (don't commit).
+1. If it's still stable and builds without problems, merge it into the master branch.
+1. Use the just merged commit to build a new electron app (don't commit!). Remember that there are other OS than just your own.  
+1. Test that electron app again, just in case.  
+1. Create a release as described [here](https://help.github.com/en/articles/creating-releases). Use the X.Y.Z Versioning. Version numbers are to be written with a leading `v`, e.g. `v1.0.4`. The name field is to be used to mirror the version name if no other name is applicable. The longer information field should be used to: 
 - Link to newly compiled javascript files, including d.ts files.  
 - Link to release-specific documentation
 - Provide changelogs
 - List fixed bugs
-8. Add the electron standalone build(s) as a downloadable file to the release and publish the release.  
+8. Add the electron standalone build(s) as a downloadable file to the release and publish the release.
+
