@@ -29,11 +29,11 @@ FUDGE
 │  │  │  └ ...
 │  │  └ ...
 │  └ ...
-├ UI
+├ UserInterface
 │  ├ Build
 │  ├ Source
 │  └ ...
-├ Net
+├ Network
 │  ├ Build
 │  ├ Source
 │  └ ...
@@ -68,12 +68,12 @@ FUDGE
 The Core Mechanics, everything the average basic game needs. Includes, but is not limited to: Engine, Scenes, Rendering, Animations, Components, Lights, Meshes, Shaders, Textures, Transfer.  
 Needs to be included in the exported game for it to work.
 
-### `Fudge.Net`
+### `Fudge.Network`
 Networking Code. 
 Needs to be included in the exported game if used.
 
-### `Fudge.UI`
-Everything about UI. Used by the editors.
+### `Fudge.UserInterface`
+Everything about UI. Used by the editors and may be used in a game.
 Needs to be included in the exported game if used.
 
 ### `Fudge.EditorScene`
