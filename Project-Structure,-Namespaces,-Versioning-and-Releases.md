@@ -16,7 +16,7 @@ There can be more folders used if needed.
 ### Special folders  
 - `Test` contains Fudge tests, that check different aspects of the engine in an isolated environment. Check all of these before creating a release.  
 - `Documentation` contains everything that is part of the documentation, including the `Reference` generated from jdoc, `Tutorials` with accompanying `Examples` for users to work with and learn how to use Fudge.  
-- `Other` contains everything that doesn't belong into any of the other folders, such as log files, logos, isolated experiments that aren't reliable on Fudge code directly, etc. **May be deleted in the future!**
+- `Miscellaneous` contains everything that doesn't belong into any of the other folders, such as log files, logos, isolated experiments that aren't reliable on Fudge code directly, etc. **May be deleted in the future!**
 
 ```
 FUDGE
@@ -56,7 +56,7 @@ FUDGE
 │  ├ Tutorials
 │  ├ Examples
 │  └ ...
-└ Other
+└ Miscellaneous
    ├ Experiments
    ├ Design
    └ ...
