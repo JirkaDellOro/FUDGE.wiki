@@ -126,9 +126,9 @@ On how to create a release, refer to [this](https://help.github.com/en/articles/
 1. Use the just merged commit to build a new electron app (don't commit!). Remember that there are other OS than just your own.  
 1. Test that electron app again, just in case.  
 1. Create a release as described [here](https://help.github.com/en/articles/creating-releases). Use the X.Y.Z Versioning. Version numbers are to be written with a leading `v`, e.g. `v1.0.4`. The name field is to be used to mirror the version name if no other name is applicable. The longer information field should be used to: 
-  - Link to newly compiled javascript files, including d.ts files.  
-  - Link to release-specific documentation
-  - Provide changelogs
-  - List fixed bugs
+    1. Link to newly compiled javascript files, including d.ts files.  
+    1. Link to release-specific documentation
+    1. Provide changelogs
+    1. List fixed bugs
 1. Add the electron standalone build(s) as a downloadable file to the release and publish the release.
 
