@@ -92,27 +92,26 @@ Displays a Mesh and provides tools for simple modelling.
 
 ![](https://img.shields.io/github/release/plagiatus/functionanalyser?color=A84B02&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAELUExURf%2F%2F%2F1gpBlkpBlkpCForCFosCVsrCVssCVstClwtClwuC10sCWE0FGI0EGM0EGQ4GmUvBmcxCWguBWgxCWowBmoxB2sxBmsxB2syCmszCWwyCGwzCWw0C20zCW0zCm00Cm40CW40Cm41C281Cm82DHM7EHVOM4Q9BoZkTIs9Ao0%2FA5JCBJlFA6VGAqZIAKZJAqdIAKdJBqdKAqdKA6dLAqdLA6hKAqhLAahLAqhLA6hMA6hMBKlLAalNBKlNCqlPDqpMAq1VGbRlLsV8O8WbaMyIR9OlcNXJwNmeYNy3ndzTzOHCrOOwc%2BS6gue8g%2Bm4fOvBievCievXyPLIj%2FPKkPTKkPfPlPnSmf3Tl6NLaSQAAAABdFJOUwBA5thmAAAAtUlEQVQYGU3BBztCARSA4Y%2FGaZgtQh1C2riFY2cVTRnx%2F3%2BJe1PP0%2Fsy5fMxbykkElplJh%2BWiUgBT3tBRPzP%2FRURWewAa%2BJ5%2F10WVxzY2IuKKywiUVUgMYqlA%2BIKpHPJDJAatFTjweC66uBzCyhmt3VqfFgCas3dA%2F233zTgxJyfHXVtVhpmQM3sqlHOZI8cM7sAusdmt2d28zQ0q7%2FhebzufTv1r9fLe2YeXs6tese80%2BoHE38XTxhxc%2Fi9LQAAAABJRU5ErkJggg%3D%3D)
 
-**Once the first version is released, the master branch should only ever be on the latest stable _release_!**
+**Once the first version is released, the master branch solely keeps the latest stable _release_! Work in branches on the next versions**
 
 If the user wants to use an older version of FUDGE, there will be a Webservice which will enable them to look for older FUDGE versions and provide them with the matching data. Every released version of FUDGE can be used to create games, but it is always recommended to use the latest version since it is probably the most stable.
-FUDGE will provide the user with a Webservice, which will update the User Project to be compatible with the latest FUDGE version automatically.
+
+## Update for user projects
+Each new version of FUDGE must be able to load a user project saved by a previous version and save in the current format. Thus, a an old project can be updated by sending it through a cascade of the later versions of FUDGE. There should be a webservice that does this, users can upload their projects to and download a desired version.
 
 ## Packaging
-
 A FUDGE user is provided with different ways to integrate the FUDGE package into their game 
 - A user can choose to include FUDGE directly from a local repository
-- You can also use an online reference to FUDGE 
+- You can also use an online reference to FUDGE  
 
-FUDGE also supports the use of games as a progressive Webapp, which then updates the used FUDGE version to the latest after an internet connection is provided. 
+FUDGE also supports the use of games as a progressive Webapps.
 
 ## Development Branch
-
 Use different branches for developing/changing different aspects of the editor instead and merge and test on the `development` branch. Patch candidates may be released as an unstable version if necessary. It should be named `vX.Y.Z-pre1` etc. _These unstable releases are to be used sparingly._   
 Use [pull requests](https://help.github.com/en/articles/creating-a-pull-request) to request a merge into the development branch. If the admins approve of your change, it will be merged.
 
 ## Release
-
-**Releases are to be performed exclusively by Admins!**
+**Releases are to be performed exclusively by admins!**
 
 If you're not familiar with MAJOR.MINOR.PATCH versioning, please [read this first](https://semver.org/). FUDGE Versions are to be annotated with a leading `v`.
 
@@ -120,7 +119,6 @@ On how to create a release, refer to [this](https://help.github.com/en/articles/
 
 
 ### step by step
-
 1. Make sure the version on the development branch is (as) bug free (as possible) and can be considered stable. Also see the `Test` folder.
 1. If something in the structure of the json files has changed, write a converter for the coming version from the currently latest version and add it to the webservice. 
 1. Create an electron build of the new version and test that again (don't commit).
@@ -128,9 +126,9 @@ On how to create a release, refer to [this](https://help.github.com/en/articles/
 1. Use the just merged commit to build a new electron app (don't commit!). Remember that there are other OS than just your own.  
 1. Test that electron app again, just in case.  
 1. Create a release as described [here](https://help.github.com/en/articles/creating-releases). Use the X.Y.Z Versioning. Version numbers are to be written with a leading `v`, e.g. `v1.0.4`. The name field is to be used to mirror the version name if no other name is applicable. The longer information field should be used to: 
-- Link to newly compiled javascript files, including d.ts files.  
-- Link to release-specific documentation
-- Provide changelogs
-- List fixed bugs
-8. Add the electron standalone build(s) as a downloadable file to the release and publish the release.
+  - Link to newly compiled javascript files, including d.ts files.  
+  - Link to release-specific documentation
+  - Provide changelogs
+  - List fixed bugs
+1. Add the electron standalone build(s) as a downloadable file to the release and publish the release.
 
