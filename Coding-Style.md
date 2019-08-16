@@ -79,7 +79,7 @@ Literal strings should be enclosed in double quotiation marks e.g. `"Hello World
 ## Magic numbers
 Are simply disallowed. Never use a literal value in a function call when its meaning is not extremely obvious (e.g. `Math.pow(x, 5)` to retrieve x to the power of 5). In all other cases, define a variable with a explanatory name and assign the literal value to it. This way, there is a value and a meaning to it, and its value can be changed in a single place.
 ## Files
-Use one file per class. Interfaces may be compiled with using classes. Use PascalCase for filenames, exactly the same name as the classes.
+Use one file per class. As an exception, tiny subclasses may be stored with the superclass. Interfaces may be stored with the class they are strongly connected to. Use PascalCase for filenames, exactly the same name as the classes.
 ## Additional reading
 https://github.com/basarat/typescript-book/blob/master/docs/styleguide/styleguide.md  
 https://github.com/Platypi/style_typescript  
