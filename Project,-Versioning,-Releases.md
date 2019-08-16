@@ -1,22 +1,17 @@
 # Structure
 ## File Structure
-
-Foldernames must be capitalised.
-
-For filenames see the [Coding Style](https://github.com/JirkaDellOro/FUDGE/wiki/Coding-Style#files)
-
-Top-level folders are reserved for directly Fudge relevant things. Everything else belongs into the `Other` folder.
-
-Everything that is supposed to be bundled into a single .js file (e.g. everything inside one namespace) is to be put into the same top-level folder. Inside a top-level folder with Fudge sourcecode, there should be the folders `Build` and `Source`.  
-- `Source` holds the source code (.ts files), organised using sensible folder structures.
-- `Build` holds the compiled .js, .d.ts as well as .js.map file  
-
-There can be more folders used if needed.
+- Foldernames must be PascalCase  
+- For filenames see the [Coding Style](https://github.com/JirkaDellOro/FUDGE/wiki/Coding-Style#files)  
+- Top-level folders are reserved for FUDGE modules and documentation. There is another folder "Miscellaneous" on this level that holds everything else.  
+- Everything that is supposed to be bundled into a single .js file (e.g. everything inside one namespace) is to be put into the same top-level folder. Inside a top-level folder with FUDGE sourcecode, there should be the folders `Build` and `Source`.  
+  - `Source` holds the source code (.ts files), organised using sensible folder structures.
+  - `Build` holds solely generated files like the compiled .js, .d.ts as well as .js.map file  
+- There can be more folders used if needed.  
 
 ### Special folders  
-- `Test` contains Fudge tests, that check different aspects of the engine in an isolated environment. Check all of these before creating a release.  
-- `Documentation` contains everything that is part of the documentation, including the `Reference` generated from jdoc, `Tutorials` with accompanying `Examples` for users to work with and learn how to use Fudge.  
-- `Miscellaneous` contains everything that doesn't belong into any of the other folders, such as log files, logos, isolated experiments that aren't reliable on Fudge code directly, etc. **May be deleted in the future!**
+- `Test` contains FUDGE tests, that check different aspects of the engine in an isolated environment. Check all of these before creating a release.  
+- `Documentation` contains everything that is part of the documentation, including the `Reference` generated from jdoc, `Tutorials` with accompanying `Examples` for users to work with and learn how to use FUDGE.  
+- `Miscellaneous` contains everything that doesn't belong into any of the other folders, such as log files, logos, isolated experiments that aren't reliable on FUDGE code directly, etc. **May be deleted in the future!**
 
 ```
 FUDGE
@@ -40,9 +35,9 @@ FUDGE
 ├ Editor
 │  ├ Build
 │  ├ Source
-│  │  ├ EditorScene
-│  │  ├ EditorAnimation
-│  │  └ EditorSketch
+│  │  ├ ViewNode
+│  │  ├ ViewAnimation
+│  │  └ ViewSketch
 │  ├ Themes
 │  │  ├ Dark
 │  │  │  ├ Css
@@ -55,34 +50,43 @@ FUDGE
 │  ├ Reference
 │  ├ Tutorials
 │  ├ Examples
+│  ├ Design
 │  └ ...
 └ Miscellaneous
    ├ Experiments
-   ├ Design
    └ ...
 ```
 
 ## Namespaces
 
-### `Fudge`
-The Core Mechanics, everything the average basic game needs. Includes, but is not limited to: Engine, Scenes, Rendering, Animations, Components, Lights, Meshes, Shaders, Textures, Transfer.  
+### `FudgeCore`
+The core mechanics, everything the average basic game needs. Includes, but is not limited to: Engine, Node, Render, Animation, Component, Light, Mesh, Shader, Texture, Transfer.  
 Needs to be included in the exported game for it to work.
 
-### `Fudge.Network`
-Networking Code. 
-Needs to be included in the exported game if used.
+### `FudgeNetwork`
+Networking Code. Needs to be included in the exported game if used.
 
-### `Fudge.UserInterface`
-Everything about UI. Used by the editors and may be used in a game.
-Needs to be included in the exported game if used.
+### `FudgeUserInterface`
+Components for building an HTML-based user interface. Used by the editors and may be used in a game. Needs to be included in the exported game if used.
 
-### `Fudge.EditorScene`
-The Editor that makes Fudge an actual Editor and not only a library.  
-Is not needed in a finished game, only for the Fudge Editor.
+### `Fudge`
+The Editor that makes FUDGE an actual Editor and not only a library. Is a composition of different views into a FUDGE-project and its parts. Each view resides in its own folder within the source-folder of the Editor.  
+Is not needed in a finished game, only for the creation.
 
-### `Fudge.EditorXXXX`
-All other Editors that tie into the Main Editor.
-The sourcecode must be inside the `Editor/Source/EditorXXXXX` folder.
+#### `Fudge.ViewProject`
+Displays the resources that comprise the project and offers means of manipulation and configuration.
+
+#### `Fudge.ViewNode`
+Displays a Node with its children and components attached and offers a user interface for manipulation.
+
+#### `Fudge.ViewAnimation`
+Displays an animation and the objects it may manipulate and offers a user interface for editing.
+
+#### `Fudge.ViewSketch`
+Displays a vectorgrafic sketch that generates a texture and provides tools for sketching.
+
+#### `Fudge.ViewMesh`
+Displays a Mesh and provides tools for simple modelling.
 
 # Versioning and Releases
 
@@ -110,7 +114,7 @@ Use [pull requests](https://help.github.com/en/articles/creating-a-pull-request)
 
 **Releases are to be performed exclusively by Admins!**
 
-If you're not familiar with MAJOR.MINOR.PATCH versioning, please [read this first](https://semver.org/). Fudge Versions are to be annotated with a leading `v`.
+If you're not familiar with MAJOR.MINOR.PATCH versioning, please [read this first](https://semver.org/). FUDGE Versions are to be annotated with a leading `v`.
 
 On how to create a release, refer to [this](https://help.github.com/en/articles/creating-releases). Don't use git tags in this project, except for the automatically generated ones when creating a release. 
 
