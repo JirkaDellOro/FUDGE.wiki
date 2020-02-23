@@ -4,11 +4,13 @@ The developers code must be self-explanatory. This requires the strict use of na
 ## Variables and functions
 The names of variables and functions must start lowercase and follow the camelCase notation, with uppercase letters indicating the start of a new part in a compound name such as `animalLion`. The names of variables describe an information or an object. Names of functions and methods strictly describe activities e.g. `calculateHorizontalPosition(...)` or questions e.g. `isHit()`
 ## Formal parameters
-Name formal parameters in a functions signature like variables, but prefix them with an underscore
+Name formal parameters in a functions signature like variables, but prefix them with an underscore: `(_on: boolean)`  
 ## Classes, interfaces and namespaces/modules
 Names of classes, interfaces and namespaces or modules start with an uppercase Letter and then follow the camelCase notation (PascalCase). The name describes exactly one object of that type, not an activity e.g. `ObjectManager`. 
 ## Enums
-The names of enumerations and their elements are written all uppercase, with underscores seperating parts of the name e.g. `EVENT_TYPES.EXIT_FRAME`
+The names of enumerations and their elements are written all uppercase, with underscores separating parts of the name e.g. `EVENT_TYPES.EXIT_FRAME`
+## Calculated Enums
+Functions or static methods that create, calculate and return a result independent of the state of the application or any objects are considered "calculated enumerations". Thus, the style for regular Enums apply with the addition of a signature, e.g. `ROTATION_X(_angleInDegrees: number): Matrix4x4`  
 ## Static stateless methods
 Static methods of a class, that do not alter any state, but solely create and return a value or object for further processing, may be named in such a way as to describe the returned value and be written all uppercase. Like enumerations or constants, they represent values, but are calculating these at runtime. For example `Vector3.DIFFERENCE(_a: Vector3, _b: Vector3): Vector3` returns a new Vector calculated by subtracting vector `_b` from vector `_a`.  
 For comparison, the non-static method `Vector3.subtract(_subtrahend: Vector3): void` alters the vector it is called upon by subtracting the '_subtrahend' from it while not returning a value.
