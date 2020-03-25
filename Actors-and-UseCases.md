@@ -7,7 +7,7 @@ Developer|Developers work on Fudge to create and maintain the core systems, exte
 Teacher|Teachers use Fudge to educate students in design and development of games and interactive applications in an academic environment
 User|Users use Fudge, or parts thereof, to use interactive applications and play games created with Fudge
 
-<div align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/master/Documentation/Design/Actors.svg"/></div>  
+<div align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Actors.svg"/></div>  
 
 Actors|Usage
 ---|---
@@ -19,4 +19,4 @@ Developer Community|Fudge is supposed to become an open source project. Means fo
 Creator Community|Everybody should be able to use Fudge to create games and interactive applications, even in a professional environment e.g. for prototyping
 User|This is the least important of the significant actors. Of course, Fudge games must be playable and interactive applications usable. But user experience is not the focus
 
-<div align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/master/Documentation/Design/UseCasesOverview.svg"/></div>  
+<div align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/UseCasesOverview.svg"/></div>  
