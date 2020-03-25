@@ -2,7 +2,7 @@
 Framing in FUDGE describes how to map a rectangle into a given frame. Basically it is a set of information and procedures used to calculate a rectangle or points within according to another rectangle of reference, called the frame, and points within that. Pass in data of the frame into the framing to retrieve a new rectangle. Pass the frame and a point within to retrieve a mapping of that point into the resulting rectangle, or, vice versa, a rectangle and a point to retrieve the mapping of that point into a calculated frame.
 
 # Usage in Viewport  
-Framing is used heavily to calculate the cascade of rectangles a [[viewport]] renders to until the image appears on the screen. Framing in this context starts with the client-rectangle of the canvas on the screen, as defined via CSS.  
+Framing is used heavily to calculate the cascade of rectangles a [[viewport]] renders to until the image appears on the screen. Framing in this context starts with the client-rectangle of the canvas on the screen, as defined via CSS. The diagram shows the process from right to left.
 
 ![](https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Framing.svg)
 
