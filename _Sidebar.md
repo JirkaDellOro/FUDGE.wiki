@@ -1,9 +1,8 @@
 ## [Home](https://github.com/JirkaDellOro/FUDGE/wiki)   
 ## Overview   
-1. [[Motivation]](https://github.com/JirkaDellOro/FUDGE/wiki/Motivation)
-1. [Actors and Use Cases](https://github.com/JirkaDellOro/FUDGE/wiki/Actors-and-UseCases)  
+1. [[Motivation]]
+1. [[Actors and Use Cases]]
 1. [[General Guidelines]]
-1. [General Guidelines](https://github.com/JirkaDellOro/FUDGE/wiki/General-Guidelines)  
 
 ## Core  
 1. Node & Branch
