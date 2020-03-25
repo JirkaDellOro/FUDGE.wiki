@@ -1,9 +1,12 @@
+# Table of Content
 ## [Home](https://github.com/JirkaDellOro/FUDGE/wiki)   
-### Overview   
+## Overview   
 1. [Actors and Use Cases](https://github.com/JirkaDellOro/FUDGE/wiki/Actors-and-UseCases)  
 1. [General Guidelines](https://github.com/JirkaDellOro/FUDGE/wiki/General-Guidelines)  
 
-#### Appendix  
+## Core
+
+## Appendix  
 1. [Coding Style](https://github.com/JirkaDellOro/FUDGE/wiki/Coding-Style)   
 1. [Online Ressources](https://github.com/JirkaDellOro/FUDGE/wiki/Online-Ressources)  
 1. [Project, Versioning, Releases](https://github.com/JirkaDellOro/FUDGE/wiki/Project,-Versioning,-Releases)  
