@@ -8,7 +8,7 @@
 1. Node & Branch
 1. Component
 1. Resource
-1. [Framing](https://github.com/JirkaDellOro/FUDGE/wiki/Framing)  
+1. Framing
 1. [[Viewport]]
 1. [Recycler]
 1. Control
