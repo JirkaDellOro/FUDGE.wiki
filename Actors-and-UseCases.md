@@ -1,5 +1,6 @@
 For the development of FUDGE, the actors (user roles) and groups are defined as following  
 
+# Groups  
 Group|Usage
 ---|---
 Creator|Creators work with FUDGE to create games and interactive applications
