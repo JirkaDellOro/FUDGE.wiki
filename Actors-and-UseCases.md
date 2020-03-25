@@ -18,3 +18,5 @@ Developer Core Team|Creator of Fudge itself or parts thereof. Usually a more exp
 Developer Community|Fudge is supposed to become an open source project. Means for contribution must be provided to developers from a community
 Creator Community|Everybody should be able to use Fudge to create games and interactive applications, even in a professional environment e.g. for prototyping
 User|This is the least important of the significant actors. Of course, Fudge games must be playable and interactive applications usable. But user experience is not the focus
+
+<div align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/master/Documentation/Design/UseCasesOverview.svg"/></div>  
