@@ -5,7 +5,7 @@ Group|Usage
 Creator|Creators work with Fudge to create games and interactive applications
 Developer|Developers work on Fudge to create and maintain the core systems, extensions, standard assets etc.
 Teacher|Teachers use Fudge to educate students in design and development of games and interactive applications in an academic environment
-User|Users use Fudge, or parts thereof, to use interactiv applications and play games created with Fudge
+User|Users use Fudge, or parts thereof, to use interactive applications and play games created with Fudge
 
 ![Actors](https://github.com/JirkaDellOro/FUDGE/blob/master/Documentation/Design/Actors.svg)  
 
