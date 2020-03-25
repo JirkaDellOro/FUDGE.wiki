@@ -1,11 +1,11 @@
 ## [Home](https://github.com/JirkaDellOro/FUDGE/wiki)   
 ## Overview   
 1. [[Motivation]]
-1. [[Actors & UseCases]]
+1. [[Actors and UseCases]]
 1. [[General Guidelines]]
 
 ## Core  
-1. Node & Branch
+1. Node and Branch
 1. Component
 1. Resource
 1. [[Framing]]
