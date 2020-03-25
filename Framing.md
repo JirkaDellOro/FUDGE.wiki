@@ -4,7 +4,7 @@ Framing in FUDGE describes how to map a rectangle into a given frame. Basically 
 # Usage in Viewport
 ![](https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Framing.svg)
 
-Framing is used heavily to calculate the cascade of rectangles a [viewport] renders to until the image appears on the screen. Framing in this context starts with the client-rectangle of the canvas on the screen, as defined via CSS. 
+Framing is used heavily to calculate the cascade of rectangles a [viewport](Viewport) renders to until the image appears on the screen. Framing in this context starts with the client-rectangle of the canvas on the screen, as defined via CSS. 
 1. The first framing calculates the actual size of the canvas. Reduction leads to a pixelated retro look since the canvas is smaller than displayed being scaled up by CSS
 2. The next framing calculates which portion of the canvas the viewport renders to. It's a complex framing that considers absolute values (padding) and values relating to the size of the canvas (margin). The resulting rectangle is called the destination of the viewport
 3. The source is calculated yet by another simpel scaled framing. As before, reduction leads to pixelation. However, if two viewports render on the same canvas, one may render high, the other low resolution, when reduction is defined here.
