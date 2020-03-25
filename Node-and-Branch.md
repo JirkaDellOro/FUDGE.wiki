@@ -1,0 +1,2 @@
+# Foundation  
+FUDGE follows a standard model used in many game engines, mostly called the scenetree. This is a directed graph consisting of so called nodes and edges. A node holds information about parts of the whole scenery to display. The edges connect nodes in a parent-child-relationship. One node can be connected to multiple child nodes, each of 
