@@ -1,7 +1,7 @@
 ## [Home](https://github.com/JirkaDellOro/FUDGE/wiki)   
 ## Overview   
 1. [[Motivation]]
-1. [[Actors and Use Cases]]
+1. [[Actors & UseCases]]
 1. [[General Guidelines]]
 
 ## Core  
