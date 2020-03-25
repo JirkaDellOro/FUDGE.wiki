@@ -8,6 +8,7 @@ Developer|Developers work on FUDGE to create and maintain the core systems, exte
 Teacher|Teachers use FUDGE to educate students in design and development of games and interactive applications in an academic environment
 User|Users use FUDGE, or parts thereof, to use interactive applications and play games created with FUDGE
 
+# Actors  
 <div align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Actors.svg"/></div>  
 
 Actors|Usage
