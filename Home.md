@@ -1,3 +1,4 @@
+<img src="https://jirkadelloro.github.io/FUDGE/Miscellaneous/Logo/FudgeLogoText.png">
 # Why bother about FUDGE?
 Since 2010, courses for game design and development are being taught regularly at the faculty of Digital Media at Hochschule Furtwangen University (HFU) in the Black Forest, Germany. Besides development environments like Unreal Engine, Phaser, Processing etc. and, for more advanced students, our inhouse-development [FUSEE](https://github.com/FUSEEProjectTeam/Fusee), the most prominent tools for setting up and programming the game mechanics have been  
 
