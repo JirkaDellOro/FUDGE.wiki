@@ -21,4 +21,5 @@ Developer Community|FUDGE is supposed to become an open source project. Means fo
 Creator Community|Everybody should be able to use FUDGE to create games and interactive applications, even in a professional environment e.g. for prototyping
 User|This is the least important of the significant actors. Of course, FUDGE games must be playable and interactive applications usable. But user experience is not the focus
 
+# Use Cases  
 <div align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/UseCasesOverview.svg"/></div>  
