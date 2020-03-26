@@ -16,8 +16,9 @@ As in the DOM-Tree, some events can travel via [node](Node and Branch)s through 
 In addition to the standard model, with FUDGE it is also possible to broadcast an event into a branch. This event then recursively travels to all child nodes of the branch and their children and so on, respectively to all successors.
 
 # Example
-For further explanation, consider the following scenario: in a game the player sees a control panel with three buttons dimly lit. Pressing one button (e.g. by mouseclick) highlights that one while the others turn completely dark. Using a proper hierarchy of nodes, script components and the event system, this is achieved easily and safely like that:
+For further explanation, consider the following scenario: in a game the player sees a control panel with three buttons dimly lit. Pressing one button (e.g. by mouseclick) highlights that one while the others turn completely dark. Using a proper hierarchy of nodes, script components and the event system, this is one way to easily and safely achieve that:
 
+<p align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Event.svg"/></p>
 
 
 
