@@ -4,7 +4,7 @@ In modern object oriented design, it's recommended to implement composition over
 To do so, FUDGE implements a superclass Component and various subclasses of it for different task. Each component instance added to a node keeps a back reference to the node it is attached to. 
 
 # Self Containment and Reference
-Some components are self contained, so it adds information or functionality to a node without referring to [[resource]]s. The most common of this type of component is ComponentTransform, which adds spatial position and orientation to a node by using a local matrix that is contained within the component. 
+Some components are self contained, they add information or functionality to a node without referring to [[resource]]s. The most common of this type of component is ComponentTransform, which adds spatial position and orientation to a node by using a local matrix that is contained within the component instance. 
 
 Other components refer to [[resource]]s to be used when processing the node they are attached to. A very common example is ComponentMaterial, which ties a previously defined material to the node to be used when rendering the mesh attached.
 
