@@ -12,6 +12,8 @@ As in the DOM-Tree, some events can travel via [node](Node and Branch)s through 
 
 > Up and down are used in terms of a tree graph drawn upside down.
 
+When adding an EventListener, thus registering a handler for an event, it is possible to determine the phase of propagation in which the event will activate the listener.
+
 # Broadcasting
 In addition to the standard model, with FUDGE it is also possible to broadcast an event into a branch. This event then recursively travels to all child nodes of the branch and their children and so on, respectively to all successors.
 
@@ -20,5 +22,5 @@ For further explanation, consider the following scenario: in a game the player s
 
 <p align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Event.svg"/></p>
 
-
+At the start of the program, the scripts register handlers for the click-event and the target- and bubbling-phase at their container nodes, the buttons additionally for the custom "off"-event and the capture-phase. When a user clicks a button, a click event travels down the hierarchy and hits the target button in the target phase. The handler activates, highlights that button and removes the "off"-listener from the target node. The click-event then bubbles back up to the panel, where its handler gets activated. According to the information passed with the event-object, the panel script triggers the action appropriate for the target button and broadcasts the "off"-event. 
 
