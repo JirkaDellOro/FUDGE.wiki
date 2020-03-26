@@ -5,7 +5,7 @@
 1. [[General Guidelines]]
 
 ## Core  
-1. [[Graph Model]]
+1. [[Graph]]
 1. [[Component]]
 1. [[Event]]
 1. [[Resource]]
