@@ -13,7 +13,7 @@ Despite being structurally identical, nodes are called depending on their positi
 > Mostly such a tree is depicted upside down, since this it's easier to draw.  
 
 # Purpose
-Nodes contain all properties and methods to safely build such a tree. There must not be a child of a node referencing a different node as its parent. A node also contains a list of [[components]] that are attached to it, which actually comprise the information about visual and audible parts of the scene as well as behaviours of those and more. A node without [[components]] may simply serve to group its children.
+Nodes contain all properties and methods to safely build such a tree. There must not be a child of a node referencing a different node as its parent. A node also contains a list of [[component]]s that are attached to it, which actually comprise the information about visual and audible parts of the scene as well as behaviours of those and more. A node without [[component]]s may simply serve to group its children.
 
 As in the document object model, a node also serves as a transmitter for [[event]]s. Information about an event, like a mouseclick or a collision, can travel up or down along the edges of the graph and be processed by listener-functions linked to a node in that path.
 
