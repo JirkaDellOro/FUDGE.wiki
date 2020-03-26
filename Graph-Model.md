@@ -1,6 +1,18 @@
-# Directed Graph
+# Nodes and Edges
 FUDGE follows a standard model used in many game engines, mostly called the scenetree. Also the document object model, that represents websites in the browser, relies on the same structure. This is a directed graph consisting of so called nodes and edges. A node holds information about parts of the whole scenery to display. The edges connect nodes in a parent-child-relationship. 
 
-One node can reference multiple child nodes, each of which own a back reference to this parent node. These references represent the edges of the graph, thus creating a hierarchy of nodes. Directed graph in this case means, that navigation along these edges can only go up and down in the hierarchy, there is no direct edge to sibling nodes or others built in. Such a structure may be depicted as a tree.  
+Edges are not separate entities in FUDGE, but simply references to children and parent owned by each node. One node can reference multiple child nodes, each of which own a back reference to this parent node. These references represent the edges of the graph, thus creating a hierarchy of nodes. Directed graph in this case means, that navigation along these edges can only go up and down in the hierarchy, there is no direct edge to sibling nodes or others built in.  
+
+Such a structure may be depicted as a tree.  
 
 <div align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Graph.svg"/></div>
+
+# Root, Branch, Leaf  
+Though structurally they are identical, nodes are called depending on their position in the graph. A node with children but no parent may be called a root-node, since it is the starting point for a graph. A node with a parent but no child nodes is a leaf-node, since it is an end point of a graph. A node that has both, children and parent, is a branch node.  
+
+# Purpose
+Nodes contain all properties and methods to safely build such a tree. There must not be a child of a node referencing a different node as its parent. A node also contains a list of [[components]] that are attached to it, which actually comprise the information about visual and audible parts of the scene as well as behaviours of those and more. A node without [[components]] may simply serve to group its children.
+
+As in the document object model, a node also serves as a transmitter for [[event]]s. 
+
+FUDGE allows to render single branches of a graph in a [[viewport]], or in multiple [[viewport]]s e.g. from different perspectives
