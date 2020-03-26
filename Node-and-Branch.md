@@ -3,4 +3,4 @@ FUDGE follows a standard model used in many game engines, mostly called the scen
 
 One node can reference multiple child nodes, each of which own a back reference to this parent node. These references represent the edges of the graph, thus creating a hierarchy of nodes. Directed graph in this case means, that navigation along these edges can only go up and down in the hierarchy, there is no direct edge to sibling nodes or others built in. Such a structure may be depicted as a tree.
 
-![](https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Graph.svg)
+<center>![](https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Graph.svg)</center>
