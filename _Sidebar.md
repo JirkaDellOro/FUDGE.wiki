@@ -5,7 +5,7 @@
 1. [[General Guidelines]]
 
 ## Core  
-1. [[Node and Branch]]
+1. [[Graph Model]]
 1. Component
 1. Resource
 1. [[Framing]]
