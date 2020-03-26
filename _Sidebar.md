@@ -15,6 +15,7 @@
 1. [[Control]]
 1. [[Debug]]
 1. [[Time]]
+1. [[Loop]]
 1. [[Mutable & Mutator]]
 1. [[Audio]]
 
