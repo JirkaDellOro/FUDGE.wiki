@@ -8,7 +8,7 @@ Such a structure may be depicted as a tree.
 <div align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Graph.svg"/></div>
 
 # Root, Branch, Leaf  
-Though structurally they are identical, nodes are called depending on their position in the graph. A node with children but no parent may be called a root-node, since it is the starting point for a graph. A node with a parent but no child nodes is a leaf-node, since it is an end point of a graph. A node that has both, children and parent, is a branch node.
+Despite being structurally identical, nodes are called depending on their position in the graph. A node with children but no parent may be called a root-node, since it is the starting point for a graph. A node with a parent but no child nodes is a leaf-node, since it is an end point of a graph. A node that has both, children and parent, is a branch node.
 
 > Mostly such a tree is depicted upside down, since this it's easier to draw.  
 
