@@ -17,4 +17,6 @@ Nodes contain all properties and methods to safely build such a tree. There must
 
 As in the document object model, a node also serves as a transmitter for [[event]]s. Information about an event, like a mouseclick or a collision, can travel up or down along the edges of the graph and be processed by listener-functions linked to a node in that path.
 
-FUDGE allows to render the information contained in a single branch of a graph in a [[viewport]], or in multiple [[viewport]]s e.g. from different perspectives
+Since nodes represent parts of a three-dimensional scenery, they are positioned in world space. When rendering, FUDGE calculates the resulting matrix, describing the complete transformation of each node rendered, by concatenating the local transformations relative to the corresponding parents throughout the hierarchy.
+
+FUDGE allows to render the information contained in a single branch of a graph in a [[viewport]], or in multiple [[viewport]]s e.g. from different perspectives.
