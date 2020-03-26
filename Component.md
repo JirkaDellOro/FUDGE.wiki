@@ -14,3 +14,8 @@ The following diagram displays the relationship of components, [node](Graph)s an
 <p align="center">
 <img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Component.svg"/>
 </p>
+
+# ComponentScript
+A special and very flexible kind of component is the script component. User may subclass this and thus creating their own component through coding. Attached to a node, an instance of such a component can register its methods to the node as [[event]]-handlers that will automatically be called when an [[event]] is propagated to that node. Using the back reference, the script has easy access to the node.
+
+
