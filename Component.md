@@ -1,0 +1,2 @@
+# Composition over Inheritance  
+In modern object oriented design, it's recommended to implement composition over inheritance. Instead of building a deep class hierarchy, it is preferred to use a flat hierarchy and extend objects by adding small components to them. That is why there is no mesh-node or audio-node in FUDGE, but simply nodes. A mesh or an audiosample and various other components are added to the node to turn it into what ever it is supposed to be.
