@@ -7,8 +7,8 @@
 ## Core  
 1. [[Graph]]
 1. [[Component]]
-1. [[Event]]
 1. [[Resource]]
+1. [[Event]]
 1. [[Framing]]
 1. [[Viewport]]
 1. [[Recycler]]
