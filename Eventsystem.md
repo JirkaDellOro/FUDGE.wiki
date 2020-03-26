@@ -22,7 +22,7 @@ For further explanation, consider the following scenario: in a game the player s
 
 <p align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Event.svg"/></p>
 
-At the start of the program (not depicted), the scripts register handlers for the click-event and the target- and bubbling-phase at their container nodes, the buttons additionally for the custom "off"-event and the capture-phase.   
+At the start of the program (not depicted), the scripts register handlers for the click-event in the target- and bubbling-phase at their container nodes, the buttons additionally for the custom "off"-event in the capture-phase.   
 - When a user clicks a button (0), 
 - a click event travels down the hierarchy (1) 
 - and hits the target button in the target phase (2). The handler activates, highlights that button and removes the "off"-listener from the target node. 
