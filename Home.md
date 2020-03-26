@@ -1,5 +1,9 @@
 <img src="https://jirkadelloro.github.io/FUDGE/Miscellaneous/Logo/FudgeLogoText.png">  
 
-<div style="height:5em;"></div>
+<br/>
+<br/>
+<br/>
 
-Learn the core concepts of and motivations behind FUDGE, some general guidelines and more here. Further and detailed documentation can be found in the API references.
+This wiki describes the core concepts of and motivations behind FUDGE, some general guidelines and more. Browse through it before you dive deeper into FUDGE. Afterwards, the details will be much easier to understand.
+
+Further and detailed documentation can be found in the API references.
