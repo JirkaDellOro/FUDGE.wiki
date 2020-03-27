@@ -11,13 +11,13 @@
 1. [[Eventsystem]]
 1. [[Viewport]]
 1. [[Framing]]
-1. [[Recycler]]
-1. [[Control]]
-1. [[Debug]]
+1. [[Audio]]
 1. [[Time]]
 1. [[Loop]]
+1. [[Control]]
+1. [[Debug]]
+1. [[Recycler]]
 1. [[Mutable & Mutator]]
-1. [[Audio]]
 
 ## Appendix  
 1. [Coding Style](https://github.com/JirkaDellOro/FUDGE/wiki/Coding-Style)   
