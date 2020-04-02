@@ -15,7 +15,7 @@
 1. [[Time]]
 1. [[Loop]]
 1. [[Control]]
-1. [[Mutable & Mutator]]
+1. [[Mutation]]
 1. [[Debug]]
 1. [[Recycler]]
 
