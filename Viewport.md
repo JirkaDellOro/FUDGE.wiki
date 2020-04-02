@@ -6,3 +6,6 @@ While the viewport routes the contents of a graph to an output to stimulate the 
 
 # Transformation
 The [[Framing]] cascade of the viewport also makes it possible to transform display-locations into locations in the various renderbuffers or the threedimensional world.
+
+# Animation
+To display continuous movement, a viewport must be rendered periodically. To do so, add an event listener to your applications [[Loop]] that invokes a handler function calling the viewports `draw`-method
