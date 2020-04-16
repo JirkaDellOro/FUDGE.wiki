@@ -4,18 +4,19 @@ Since 2010, courses for game design and development are being taught regularly a
 - Adobe Animate for 2D-Games, as it's been a standard tool for decades, 
 - and Unity for 3D-Games, which became very popular since its first release in 2005
 
-Both environments offer editors to visually setup scenes, create assets and attach scripts to objects in the game, making it easier for beginners to enter the realms of game development.  
+Both environments offer editors to visually setting up scenes, create assets and attach scripts to objects in the game, making it easier for beginners to enter the realms of game development.  
 
 However, since most of the courses at HFU focus on practical experience and exercises outside of the lectures and seminars, remote communication, reviews, exchange and examination over the internet is vital for successful didactic in these courses. Shortcomings of existing tools in this area inhibit their adoption in an academic environment for teaching and thus drive the creation of FUDGE. That's its main focus.  
 
 # What is FUDGE?
 - A lightweight open-source game engine and editor
 - for audiovisual 2D- and 3D-games
-- running on common desktop devices (Windows, Mac, Linux)
+- the editor running on common desktop devices (Windows, Mac, Linux)
 - for use in academic environment
 - to teach students how to create digital games and interactive applications
 - and for rapid prototyping in productive environments
-- deploying results to most common plattforms (desktop, mobile, web) and operating systems (Windows, Mac, Linux)
+- deploying results to most common platforms (desktop, mobile, web) and operating systems (Windows, Mac, Linux)
+- since it's completely browser based
 
 # Aren't there better alternatives to FUDGE?
 - commercial game-engines 
@@ -34,14 +35,14 @@ However, since most of the courses at HFU focus on practical experience and exer
 
 # What is FUDGE based on?
 - purely on modern technologies of development for the web
-- HTML, CSS, Javascript, TypeScript, Node.js, WebGL, JSON, NoSQL, WebAssembly, Electron, Cordova/PhoneGap
+- HTML, CSS, Javascript, TypeScript, Node.js, WebGL, JSON, NoSQL, WebAssembly, Electron, Cordova/PhoneGap, Golden Layout
 
 # What are the main features of FUDGE?
 - visual scene-, mesh-, graphics- and animation-editor 
-- to quickly create simple assets and structures within one environment (except sound)
+- to quickly create simple assets and structures within one environment (maybe even sound)
 - thus flattening the learning curve for beginners by modelling the structures that are later enhanced by increasingly complex scripting
 - human readable document formats allow to examine and manipulate data structures
-- support version control, code reviews and communication amongst students, teachers, developers
+- support version control, code reviews and communication among students, teachers, developers
 - no separation of runtime and designtime data, games run right out of the source-repository
 - client- and server-components for network-gaming
 
