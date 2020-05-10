@@ -16,3 +16,9 @@ Synchronizes audio with the FUGDE-Node it's attached to in respect to its world 
 ## ComponentAudioListener
 Serves to set the spatial location and orientation of the reception of the audio relative to the world transformation of the FUDGE-node it is attached to.
 
+# Example
+Consider a scene with the players avatar having a conversation with an NPC in a threedimensional environment. 
+
+Such a structure may be depicted as a tree.  
+
+<div align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Graph.svg"/></div>
