@@ -1,0 +1,2 @@
+The AudioComponents integrate the WebAudio-API into FUDGE. WebAudio allows for a wide range of audio application and manipulation including sound generation, effects and spatial location and emission. It is a system using so called Audio-Graphs and is completely separated from the DOM and WebGL. Using the AudioComponents, it is possible to connect the Audio-Graphs to FUDGE-Graphs and to create auditive experiences matching the visual impressions.
+
