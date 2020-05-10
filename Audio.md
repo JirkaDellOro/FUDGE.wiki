@@ -21,4 +21,4 @@ Consider a scene with the players avatar having a conversation with an NPC in a 
 
 Such a structure may be depicted as a tree.  
 
-<div align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Graph.svg"/></div>
+<div align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Audio.svg"/></div>
