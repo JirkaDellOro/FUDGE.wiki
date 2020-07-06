@@ -1,8 +1,8 @@
 # Concept
-FUDGE consist of several modules like the core, user interface, network etc. and generalized functionality like animation and serialization. In order for these parts to work with the multitude of classes defined and yet to come, FUDGE uses a generic process to transfer information from and to objects that inherit from a common superclass. The common structure for this transfer is called Mutator.
+FUDGE consist of several modules like the core, user interface, network etc. and generalized functionality like animation and serialization. In order for these parts to work with the multitude of classes defined and yet to come, FUDGE uses a generic process to transfer information from and to objects that inherit from a common superclass. The common structure for this transfer is called mutator.
 
 # Mutable
-Mutable is a common superclass for many classes of FUDGE. It provides the functionality to create Mutators from an instance of the subclass, reduce the Mutator tailored for specific use cases like animation or user interface control, mutate the instance according to a given Mutator and update a given Mutator according to the current values of the instance properties.
+Mutable is a common superclass for many classes of FUDGE. It provides the functionality to create mutators from an instance of the subclass, reduce the Mutator tailored for specific use cases like animation or user interface control, mutate the instance according to a given Mutator and update a given Mutator according to the current values of the instance properties.
 
 # Mutator
 A Mutator is just a simple associative array without custom methods that may completely or partially represent an instance of a FUDGE-class. 
