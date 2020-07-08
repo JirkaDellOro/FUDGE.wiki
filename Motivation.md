@@ -18,7 +18,7 @@ However, since most of the courses at HFU focus on practical experience and exer
 - deploying results to most common platforms (desktop, mobile, web) and operating systems (Windows, Mac, Linux)
 - since it's completely browser based
 
-# Aren't there better alternatives to FUDGE?
+# Aren't there sweeter alternatives to FUDGE?
 - commercial game-engines 
   - mostly use proprietary data formats that are not human readable
   - difficult to handle with version control systems
@@ -33,7 +33,7 @@ However, since most of the courses at HFU focus on practical experience and exer
   - thus requiring a steep learning curve and heavy coding from the start without visual feedback
 - making it difficult to use these engines for teaching in an academic environment
 
-# What is FUDGE based on?
+# What are the ingredients for FUDGE?
 - purely on modern technologies of development for the web
 - HTML, CSS, Javascript, TypeScript, Node.js, WebGL, JSON, NoSQL, WebAssembly, Electron, Cordova/PhoneGap, Golden Layout
 
