@@ -18,7 +18,7 @@ However, since most of the courses at HFU focus on practical experience and exer
 - deploying results to most common platforms (desktop, mobile, web) and operating systems (Windows, Mac, Linux)
 - since it's completely browser based
 
-# Aren't there sweeter alternatives to FUDGE?
+# Aren't there sweeter treats?
 - commercial game-engines 
   - mostly use proprietary data formats that are not human readable
   - difficult to handle with version control systems
