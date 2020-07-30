@@ -18,6 +18,7 @@
 1. [[Mutation]]
 1. [[Debug]]
 1. [[Recycler]]
+1. [[Project]]
 
 ## Appendix  
 1. [Coding Style](https://github.com/JirkaDellOro/FUDGE/wiki/Coding-Style)   
