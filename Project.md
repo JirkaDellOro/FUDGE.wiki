@@ -16,3 +16,11 @@ are defined outside of FUDGE and edited with separate editors like
 - Prerecorded Sounds and Music 
 - Scripts
 
+# Storage
+Possible ways to store a project
+- store each resource separately in a single file
+- store all resources in a single compressed archive
+- store all internal resources in a single file and all external in separate single files
+- store all internal resources in a single file and all external in a single compressed archive
+- sort resources and store in separate files by type
+
