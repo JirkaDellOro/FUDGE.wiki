@@ -17,10 +17,19 @@ are defined outside of FUDGE and edited with separate editors like
 - Scripts
 
 # Storage
-Possible ways to store a project
+## Approaches
 - store each resource separately in a single file
 - store all resources in a single compressed archive
 - store all internal resources in a single file and all external in separate single files
 - store all internal resources in a single file and all external in a single compressed archive
 - sort resources and store in separate files by type
+## Aspects
+- many small files makes the project visible and understandable to the user outside of the FUDGE. He can view and sort the files with the regular explorer
+- it's easier and more obvious to reuse resources when they are in separate files by copying those to new projects
+- using separate files it is much harder to load the correct files into the browser at runtime, since iteration through a directory tree is not an option. Metadata for the project may become necessary.
+- using archives and compression speeds up loading and reduces size
+## Options
+
+
+
 
