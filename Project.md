@@ -31,7 +31,7 @@ are defined outside of FUDGE and edited with separate editors like
 ## Chosen approach to start with
 - sort internal resources by type and store in a single file for each type. External resources are stored in single files and a folder structure is recommended to the user.
 
-<div align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/ProjectStructure.svg"/></div>
+<div align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/master/Documentation/Design/ProjectStructure.svg"/></div>
 
 
 
