@@ -16,9 +16,10 @@
 1. [[Loop]]
 1. [[Control]]
 1. [[Mutation]]
-1. [[Debug]]
-1. [[Recycler]]
+1. [[Serialization]]
 1. [[Project]]
+1. [[Recycler]]
+1. [[Debug]]
 
 ## Appendix  
 1. [Coding Style](https://github.com/JirkaDellOro/FUDGE/wiki/Coding-Style)   
