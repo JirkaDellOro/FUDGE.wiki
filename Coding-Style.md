@@ -19,7 +19,7 @@ For comparison, the non-static method `Vector3.subtract(_subtrahend: Vector3): v
 ## Avoid ambiguities
 Bad example from the DOM-API: `getElementById(...)` vs `getElementsByTagName(...)`. Only the little `s` in the middle indicates that one returns a collection, not a single element. Better: `getElementCollectionByTagName(...)`. However, in `getElements(...)`, the `s` is clearly visible. 
 ## Prefixes
-Some prefixes may be helpful for finding names for variables, use is encouraged. Find new prefixes by determining the kind of information described (not necessarily the data type), stripping away the vowel and taking the first three letters.
+Some prefixes may be helpful for finding names for variables, use is encouraged. Following is a list of prefixes that should be used.
 
 |Prefix|Example|Meaning|
 |---|---|---|
@@ -39,6 +39,8 @@ Some prefixes may be helpful for finding names for variables, use is encouraged.
 `vct`|`vctPosition`|a vector
 `id`|`idResource`|an identifier  
 `hnd`|`hndEvent`|a handler  
+
+Find new prefixes by determining the kind of information described (not necessarily the data type), stripping away the vowel and taking the first three letters. 
 
 ## Use context and reduce redundancy
 For example, `state` may have different meaning depending on the context. `Machine.state` indicates something different than `Address.state`. However, it is redundant to write `Machine.stateTheMachineOperatesIn` or `Address.stateAsThePoliticalEntity`, since the context is provided already by the namespaces. Use this instead of implementing redundancies.
