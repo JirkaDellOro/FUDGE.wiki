@@ -23,6 +23,8 @@
 1. [[Configuration]]
 
 ## UserInterface  
+## NetWork
+## Physic
 
 ## Appendix  
 1. [Coding Style](https://github.com/JirkaDellOro/FUDGE/wiki/Coding-Style)   
