@@ -17,6 +17,7 @@
 1. [[Control]]
 1. [[Mutation]]
 1. [[Serialization]]
+1. [[Resource]]
 1. [[Project]]
 1. [[Recycler]]
 1. [[Debug]]
