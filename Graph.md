@@ -25,6 +25,6 @@ Despite being structurally identical, nodes are called depending on their positi
 
 > Mostly such a tree is depicted upside down, since this it's easier to draw.  
 
-## Convention in FUDGE
-Every graph consists at least of one node. And one node, as root, may represent via its references to its descendants a whole graph. In FUDGE Such a node is called graph, when it is registered as a [[resource]] to be reused. Entities in the game consisting of multiple nodes and components can be saved as a graph to serve as a template and many instances of that graph may then populate the scene. 
+## Graph in FUDGE
+Every graph consists at least of one node. And one node, as root, may represent via its references to its descendants a whole graph. In FUDGE Such a node is called graph, when it is registered as a [[resource]] to be reused. Entities in the game consisting of multiple nodes and components can be saved as a graph to serve as a template and many instances of that graph may then populate the scene. The car of the example may be registered as a graph and then hundreds of cars, being copies of that graph, can be inserted into the scene graph to drive around the game world. Again, since there is a single root node for any graph, this can be attached as child to another node.
 
