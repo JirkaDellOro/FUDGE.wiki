@@ -15,7 +15,7 @@ Despite being structurally identical, nodes are called depending on their positi
 # Purpose
 Nodes contain all properties and methods to safely build such a tree. There must not be a child of a node referencing a different node as its parent. A node also contains a list of [[component]]s that are attached to it, which actually comprise the information about visual and audible parts of the scene as well as behaviours of those and more. A node without [[component]]s may simply serve to group its children.
 
-As in the document object model, a node also serves as a transmitter for [[event]]s. Information about an event, like a mouseclick or a collision, can travel up or down along the edges of the graph and be processed by listener-functions linked to a node in that path.
+As in the document object model, a node also serves as a transmitter for [event](../Eventsystem)s. Information about an event, like a mouseclick or a collision, can travel up or down along the edges of the graph and be processed by listener-functions linked to a node in that path.
 
 Since nodes represent parts of a three-dimensional scenery, they are positioned in world space. When rendering, FUDGE calculates the resulting matrix, describing the complete transformation of each node rendered, by concatenating the local transformations relative to the corresponding parents throughout the hierarchy.
 
