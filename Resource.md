@@ -3,5 +3,5 @@ A lot of data can be used in different places without the need to create copies 
 
 Using [[component]]s, standard resources like meshes, materials and sounds are tied to [node](Graph)s.
 
-# NodeResource
-Just as with resources, it is desirable to reuse a node with a complex setup or even a whole graph in different locations of a scene. This can be achieved by registering it to FUDGE as a NodeResource. When instantiating a NodeResource, FUDGE copies the resource but the copy keeps a reference to the original. Thus, e.g. changes made to the original can be automatically transferred to the copies and vice versa. 
+# Graph
+Just as with resources, it is desirable to reuse a node with a complex setup or even a whole graph in different locations of a scene. This can be achieved by registering it to FUDGE as a Graph. When instantiating a Graph, FUDGE copies the resource but the copy keeps a reference to the original. Thus, e.g. changes made to the original can be automatically transferred to the copies and vice versa. 
