@@ -25,7 +25,7 @@
 
 ## UserInterface  
 ## NetWork
-## Physic
+## Physics
 
 ## Appendix  
 1. [Coding Style](https://github.com/JirkaDellOro/FUDGE/wiki/Coding-Style)   
