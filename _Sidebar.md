@@ -23,6 +23,8 @@
 1. [[Configuration]]
 
 ## UserInterface  
+1. [[User Interface Concepts]]
+1. [[User Interface Editor]]
 ## NetWork
 ## Physics
 
@@ -30,4 +32,3 @@
 1. [Coding Style](https://github.com/JirkaDellOro/FUDGE/wiki/Coding-Style)   
 1. [Online Ressources](https://github.com/JirkaDellOro/FUDGE/wiki/Online-Ressources)  
 1. [Project, Versioning, Releases](https://github.com/JirkaDellOro/FUDGE/wiki/Project,-Versioning,-Releases)  
-
