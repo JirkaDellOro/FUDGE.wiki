@@ -7,6 +7,7 @@ Fudge is equipped with functionality to create User Interfaces easily or even au
 Custom Elements in Fudge are generic HTML-Elements extended by the functionality to
 -	display the value of a mutable as HTML
 -	retrieve interactions from the user and update the mutable accordingly
+
 Custom elements may comprise other HTML-Elements including other custom elements.
 They can then be mapped to a specific mutable, so that the generator can use them to display and update the content of said mutable.
 Additionally, custom elements can be defined inside HTML via the template-tag and then registered and mapped to a specific mutable via javascript. 
