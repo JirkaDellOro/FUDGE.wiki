@@ -5,3 +5,6 @@ Using [[component]]s, standard resources like meshes, materials and sounds are t
 
 # Graph
 It is often desirable to reuse a node with a complex setup or even a whole branch in different locations of a scene. This can be achieved by registering it to FUDGE as a Graph. When instantiating a Graph, FUDGE copies the resource but the copy keeps a reference to the original. Thus, e.g. changes made to the original can be automatically transferred to the copies and vice versa. 
+
+# idResource
+# Namespace-Registration
