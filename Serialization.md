@@ -5,4 +5,7 @@ Related to [[Mutation]] is the concept of Serialization. While mutation is used 
 Serialization also serves the purpose of storing information in separate files in a human readable format using the JSON-methods. Thus, serialization-objects are created in such a way, as to yield a neatly formatted strings when using `JSON.stringify()` and turn into valid serialization-objects with `JSON.parse()`.  
 
 # Interface
-A class implementing the interface `Serializable` requires the implementation of the methods ` public serialize(): Serialization` and `public async deserialize(_serialization: Serialization): Promise<Serializable>`  
+A class implementing the interface `Serializable` requires the implementation of the methods ` public serialize(): Serialization` and `public async deserialize(_serialization: Serialization): Promise<Serializable>`. In order to use the serialization-Methods of the classes `Serializer` and [[Project]], the objects to serialize or deserialize must be instances of classes implementing this interface.
+
+# Namespace registration
+In order to use the serialization with classes created in other namespaces outside of FUDGE, register the namespace with the Serializer or the Project using `Project.registerScriptNamespace(_namespace: Object)` or `Serializer.registerNamespace(_namespace: Object)` respectively.
