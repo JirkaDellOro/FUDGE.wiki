@@ -20,11 +20,20 @@ FUDGE allows to render the information contained in a single branch of a graph i
 A car may be constructed with one node holding the information to display the cars body, and four child nodes, each representing a wheel. This setup makes sense, since the wheels, being attached, move with the cars body, while also moving relative to it, rotating and being pushed in. 
 
 # Terminology
-## Root, Branch, Leaf  
-Despite being structurally identical, nodes are called depending on their position in the graph. A node with children but no parent may be called a root-node, since it is the starting point for a graph. A node with a parent but no child nodes is a leaf-node, since it is an end point of a graph. A node that has both, children and parent, is a branch node.
+## Common  
+Despite being structurally identical, nodes are called depending on their position in the graph. A node with children but no parent may be called a **root-node**, since it is the starting point for a graph. A node with a parent but no child nodes is a **leaf-node**, since it is an end point of a graph. A node that has both, children and parent, is a **branch-node**.
 
 > Mostly such a tree is depicted upside down, since this it's easier to draw.  
 
-## Graph in FUDGE
-Every graph consists at least of one node. And one node, as root, may represent via its references to its descendants a whole graph. In FUDGE such a node is called graph, when it is registered as a [[resource]] to be reused. So graph can describe an entity in a game consisting of multiple nodes and components and serves as a template. Many instances, respectively copies, of that graph may then populate the scene. The car of the example may be registered as a graph and then hundreds of car-instances be inserted into the scene graph to drive around the game world. Again, since there is a single root-node for any graph, this root can be attached as child to another node in a bigger graph an thus become a branch in that graph.
+## FUDGE
+Every graph consists at least of one node. And one node, as root, may represent via its references to its descendants a whole graph. So there is some ambiguity. When working in FUDGE, try to stick to the following conventions.
+
+### Node
+When processing a single node, without including other nodes related to it, use the term **node**.
+
+### Branch
+When processing a node including its descendants, use the term **branch** for that node.
+
+### Graph
+A **graph** is a branch registered as a [[resource]] to be reused. So a graph describes an entity in a game consisting of multiple nodes and components and serves as a template. Many instances, respectively copies, of that graph may then populate the scene. The car of the example may be registered as a graph and then hundreds of car-instances be inserted into the scene graph to drive around the game world. Again, since there is a single root-node for any graph, this root can be attached as child to another node in a bigger graph an thus become a branch in that graph.
 
