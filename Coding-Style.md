@@ -44,7 +44,7 @@ Some prefixes may be helpful for finding names for variables, use is encouraged.
 
 Find new prefixes by determining the kind of information described (not necessarily the data type), stripping away the vowel and taking the first three letters. 
 
-# Visibility
+# Visibility & Scope
 Always use visibility modifiers!
 ## public
 Though `public` is the default, also mark properties as `public` if they are
@@ -52,6 +52,8 @@ Though `public` is the default, also mark properties as `public` if they are
 For protected properties use the Florin (ƒ) as a prefix. This way, you can create accessors with the same name but without the Florin.
 ## private
 Wherever possible, use the javascript notation (#) for private instance fields, don't use the private keyword. This way, you can create accessors with the same name but without the #. This notation is not fully supported yet by Firefox and TypeScript doesn't manage the use on static fields. Use the `private` keyword where necessary.
+## parameters
+See https://github.com/JirkaDellOro/FUDGE/wiki/Coding-Style#formal-parameters
 
 # Comments
 Use comments sparsely! If you feel that some code needs commenting rethink it and the naming of its components. Remember that you need to maintain comments just as you need to maintain code. Otherwise comments are not only useless but obstructive. Comments are allowed in the following cases
