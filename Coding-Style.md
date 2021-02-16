@@ -18,6 +18,8 @@ Static methods of a class, that do not alter any state, but solely create and re
 For comparison, the non-static method `Vector3.subtract(_subtrahend: Vector3): void` alters the vector it is called upon by subtracting the '_subtrahend' from it while not returning a value.
 ## Avoid ambiguities
 Bad example from the DOM-API: `getElementById(...)` vs `getElementsByTagName(...)`. Only the little `s` in the middle indicates that one returns a collection, not a single element. Better: `getElementCollectionByTagName(...)`. However, in `getElements(...)`, the `s` is clearly visible. 
+## Use context and reduce redundancy
+For example, `state` may have different meaning depending on the context. `Machine.state` indicates something different than `Address.state`. However, it is redundant to write `Machine.stateTheMachineOperatesIn` or `Address.stateAsThePoliticalEntity`, since the context is provided already by the namespaces. Use this instead of implementing redundancies.
 ## Prefixes
 Some prefixes may be helpful for finding names for variables, use is encouraged. Following is a list of prefixes that should be used.
 
@@ -42,8 +44,14 @@ Some prefixes may be helpful for finding names for variables, use is encouraged.
 
 Find new prefixes by determining the kind of information described (not necessarily the data type), stripping away the vowel and taking the first three letters. 
 
-## Use context and reduce redundancy
-For example, `state` may have different meaning depending on the context. `Machine.state` indicates something different than `Address.state`. However, it is redundant to write `Machine.stateTheMachineOperatesIn` or `Address.stateAsThePoliticalEntity`, since the context is provided already by the namespaces. Use this instead of implementing redundancies.
+# Visibility
+Always use visibility modifiers!
+## public
+Though `public` is the default, also mark properties as `public` if they are
+## protected
+For protected properties use the Florin (ƒ) as a prefix. This way, you can create accessors with the same name but without the Florin.
+## private
+Wherever possible, use the javascript notation (#) for private instance fields, don't use the private keyword. This way, you can create accessors with the same name but without the #. This notation is not fully supported yet by Firefox and TypeScript doesn't manage the use on static fields. Use the `private` keyword where necessary.
 
 # Comments
 Use comments sparsely! If you feel that some code needs commenting rethink it and the naming of its components. Remember that you need to maintain comments just as you need to maintain code. Otherwise comments are not only useless but obstructive. Comments are allowed in the following cases
@@ -61,9 +69,9 @@ Comments about licensing or links to sources used etc.
 # Hide internal structure
 A developer using a class should not be forced to learn its internal structure first, but must be enabled to intuitively work with it. This rule has some consequences on the design of such a class.
 - mostly, all attributes should be private or protected.
-- don't implement getter and setter just to alter or retrieve those attributes. If necessary, make them public.
+- don't implement accessors just to alter or retrieve those attributes. If necessary, make them public.
 - however, if an attribute is not entirely intuitive like `color`, it should not be revealed at, since the valid manipulation would require knowledge of internals. Instead, provide functions that describe a desired effect, so that the user can write for example `Motor.start()` instead of `Motor.running = true` 
-- Using a setter or getter must not have sideffects, a user will not expect anything other than setting or retrieving a value. Use a function instead implies that there maybe more complex things happening in the background. Compare `oject.x = 10` to `object.setHorizontalPosition(10)`
+- Using a accessors must not have sideffects other then what is needed to acquire or store the appropriate information. A user will not expect anything other than setting or retrieving a value. Use a function instead implies that there may be more complex things happening in the background and sideeffects altering the objects state. Compare `oject.x = 10` to `object.setHorizontalPosition(10)`
 
 # Structure
 ## Size
