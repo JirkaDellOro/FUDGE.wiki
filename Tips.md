@@ -16,3 +16,32 @@ This will open your keybindings.json file where you can overwrite the Default Ke
   }
 ]
 ```
+
+# Auto-Watch
+It's possible to start a watch task when VSCode opens a folder. This way, you won't forget to compile. Adjust your task.json-file to the following pattern:
+```plaintext
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558 
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "typescript",
+            "tsconfig": "tsconfig.json",
+            "option": "watch",
+            "problemMatcher": [
+                "$tsc-watch"
+            ]
+        },
+        {
+            "label": "auto-watch",
+            "type": "shell",
+            "command": "tsc -watch",
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        }
+    ]
+}
+```
+In the command-palette (Strg+Shift+P oder F1) activate the option "Tasks: Allow automatic tasks in folder". 
