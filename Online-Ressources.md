@@ -55,6 +55,12 @@ https://developer.mozilla.org/es/docs/Web/API/WebGL_API/WebGL_best_practices
 https://stackoverflow.com/questions/17382321/requestanimationframe-garbage-collection  
 https://www.smashingmagazine.com/2012/11/writing-fast-memory-efficient-javascript/  
 https://trackjs.com/blog/monitoring-javascript-memory/  
+https://stackoverflow.com/questions/18364175/best-practices-for-reducing-garbage-collector-activity-in-javascript  
+https://hub.packtpub.com/6-javascript-micro-optimizations-need-know/  
+http://buildnewgames.com/garbage-collector-friendly-code/  
+https://developer.mozilla.org/de/docs/Web/JavaScript/Memory_Management  
+
+
 
 
 # General
@@ -74,7 +80,9 @@ https://colorlib.com/wp/javascript-engines-for-building-games/
 http://mobilehtml5.org/  
 https://www.html5rocks.com/en/tutorials/developertools/devtools-terminal/  
 https://www.peterkroener.de/50-kleine-tipps-und-tricks-zu-den-chrome-developer-tools/   
-https://clara.io/
+https://clara.io/  
+https://medium.com/young-coder/private-fields-in-typescript-3-8-true-privacy-at-last-fb4f194305d9  
+
 
 # Localization
 https://poeditor.com/
