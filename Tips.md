@@ -45,3 +45,12 @@ It's possible to start a watch task when VSCode opens a folder. This way, you wo
 }
 ```
 In the command-palette (Strg+Shift+P oder F1) activate the option "Tasks: Allow automatic tasks in folder". 
+
+# Symlink
+If you create a project and you want to have the latest FUDGE-modules from your local repository coming with it, you may want to link the appropriate directories to it instead of copying them. You may do so using symlinks. To create a symlink, type the following into a terminal:
+
+`mklink /J "NameOfLink" "PathToDirectory"`
+
+use the quotation marks!
+
+
