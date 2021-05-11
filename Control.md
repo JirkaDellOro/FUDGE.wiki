@@ -8,7 +8,7 @@ Proportional, integral or differential mapping, an amplification factor and a li
 
 ## Control types  
   
-### Proporional   
+### Proportional   
  The output simply follows the scaled and delayed input.
 ### Integral  
  The output value changes over time with a rate given by the scaled and delayed input. 
