@@ -1,6 +1,6 @@
 # Control 
 
-The class control in FUDGE makes it easier to implement the user-interactions with the application.  
+The class Control in FUDGE makes it easier to implement the user-interactions with the application.  
 Processes input signals of type number and generates an output signal of the same type.  
 Proportional, integral or differential mapping, an amplification factor and a linear damping / delay are used to process the input signal.  
 
