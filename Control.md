@@ -7,20 +7,36 @@ Proportional, integral or differential mapping, an amplification factor and a li
 ![Control structure](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Control.svg)
 
 ## Control types  
-  
-### Proportional   
- The output simply follows the scaled and delayed input.
-### Integral  
- The output value changes over time with a rate given by the scaled and delayed input. 
-### Differential  
- The output value reacts to changes of the scaled input and drops to 0 with given delay, if input remains constant.
+### Input
 
+ Input from a control unit is only understood as being on or off from the computer,  
+ if a key is pressed, the software gets the value 1 or the value 0 if the key is not pressed.  
+ The input can be changed in advance if you would get different values on different inputs
+
+ An example of an input that can have a negative value:
+![Input](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Control_Input.svg)
+
+### Proportional   
+ The output simply follows the scaled and delayed input.  
+ Output of the controller of the example. Proportional with a scaling of 2 and a delay of 1sec (1000ms):
+![Proporional](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Control_PROPORTIONAL.svg)
+### Integral  
+ The output value changes over time with a rate given by the scaled and delayed input.  
+ Output of the controller of the example. Integral with a scale of 0.01 and no delay:
+![Integral](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Control_INTEGRAL.svg)
+### Differential  
+ The output value reacts to changes of the scaled input and drops to 0 with given delay, if input remains constant.  
+ Output of the controller of the example. Differential with a scaling of 2 and a delay of 1sec (1000ms):
+![Differential](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Control_DIFFERENTIAL.svg)
 # Axis
 
 Handles multiple controls as inputs and creates an output from that.  
 Axis calculates the output summing up the inputs and processing the result using its own settings.  
 
 ![Axis structure](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Axis.svg)
+
+Axis can be used to process other input devices such as just a keyboard,  
+by using the controllers as axes of input, even a joystick or something similar can be used as input
 
 # Keyboard controls
 
