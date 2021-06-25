@@ -18,15 +18,15 @@ Proportional, integral or differential mapping, an amplification factor and a li
 
 ### Proportional   
  The output simply follows the scaled and delayed input.  
- Output of the controller of the example. Proportional with a scaling of 2 and a delay of 1sec (1000ms):
+ Output of the controller of the example. Red without changes, blue with the skailing of 2 and green with a delay of 1 sec (1000ms).
 ![Proporional](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Control_PROPORTIONAL.svg)
 ### Integral  
  The output value changes over time with a rate given by the scaled and delayed input.  
- Output of the controller of the example. Integral with a scale of 0.01 and no delay:
+Output of the controller of the example. Red without changes, blue with a skail of 0.25 and green with a delay of 1 sec (1000ms).
 ![Integral](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Control_INTEGRAL.svg)
 ### Differential  
  The output value reacts to changes of the scaled input and drops to 0 with given delay, if input remains constant.  
- Output of the controller of the example. Differential with a scaling of 2 and a delay of 1sec (1000ms):
+Output of the controller of the example. Red without changes, blue with the skailing of 2 and green with a delay of 1 sec (1000ms).
 ![Differential](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Control_DIFFERENTIAL.svg)
 # Axis
 
