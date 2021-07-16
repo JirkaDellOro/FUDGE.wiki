@@ -25,8 +25,13 @@
 ## UserInterface  
 1. [[User Interface Concepts]]
 1. [[User Interface Editor]]
+
 ## NetWork
+
 ## Physics
+
+## Troubleshooting
+1. [[Mac usage]]
 
 ## Appendix  
 1. [Coding Style](https://github.com/JirkaDellOro/FUDGE/wiki/Coding-Style)   
