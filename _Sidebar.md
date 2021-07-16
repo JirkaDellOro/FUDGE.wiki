@@ -31,7 +31,7 @@
 ## Physics
 
 ## Troubleshooting
-1. [[Mac usage]]
+1. [[Textures on Mac]]
 
 ## Appendix  
 1. [Coding Style](https://github.com/JirkaDellOro/FUDGE/wiki/Coding-Style)   
