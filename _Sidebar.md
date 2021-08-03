@@ -32,7 +32,7 @@
 
 ## Troubleshooting
 1. [[Textures on Mac]]
-1. [[Editor on Mac / Linux]]
+1. [[Editor on Mac and Linux]]
 
 ## Appendix  
 1. [Coding Style](https://github.com/JirkaDellOro/FUDGE/wiki/Coding-Style)   
