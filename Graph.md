@@ -23,7 +23,8 @@ A car may be constructed with one node holding the information to display the ca
 ## Common  
 Despite being structurally identical, nodes are called depending on their position in the graph. A node with children but no parent may be called a **root-node**, since it is the starting point for a graph. A node with a parent but no child nodes is a **leaf-node**, since it is an end point of a graph. A node that has both, children and parent, is a **branch-node**.
 
-> Mostly such a tree is depicted upside down, since this it's easier to draw.  
+> - mostly such a tree is depicted upside down, since this it's easier to draw.  
+> - easily create a representation of such a tree at runtime in the browser's console using [[Debug]]`.branch(...)`
 
 ## FUDGE
 Every graph consists at least of one node. And one node, as root, may represent via its references to its descendants a whole graph. So there is some ambiguity. When working in FUDGE, try to stick to the following conventions.
