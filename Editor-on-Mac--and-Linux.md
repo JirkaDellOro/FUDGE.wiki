@@ -1,0 +1,2 @@
+Linux and macOS are more path sensitive than Windows. Both systems are case-sensitive.  
+In addition, the files must start with file ///: before the files for saved projects, otherwise they will not be recognized as such.
