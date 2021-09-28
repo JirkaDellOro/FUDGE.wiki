@@ -68,12 +68,12 @@ This is required. TS-Doc comments must be inserted before each namespace class, 
 ## Juridical
 Comments about licensing or links to sources used etc.
 
-# Hide internal structure
+# Encapsulation and Accessors
 A developer using a class should not be forced to learn its internal structure first, but must be enabled to intuitively work with it. This rule has some consequences on the design of such a class.
 - mostly, all attributes should be private or protected.
 - don't implement accessors just to alter or retrieve those attributes. If necessary, make them public.
-- however, if an attribute is not entirely intuitive like `color`, it should not be revealed at, since the valid manipulation would require knowledge of internals. Instead, provide functions that describe a desired effect, so that the user can write for example `Motor.start()` instead of `Motor.running = true` 
-- Using a accessors must not have sideffects other then what is needed to acquire or store the appropriate information. A user will not expect anything other than setting or retrieving a value. Use a function instead implies that there may be more complex things happening in the background and sideeffects altering the objects state. Compare `oject.x = 10` to `object.setHorizontalPosition(10)`
+- however, if an attribute is not entirely intuitive like `color`, it should not be revealed, since the valid manipulation would require knowledge of internals. Instead, provide functions that describe a desired effect, so that the user can write for example `Motor.start()` instead of `Motor.running = true` 
+- Using a accessors must not have sideffects other then what is needed to acquire or store the appropriate information. A user will not expect anything other than setting or retrieving a value. Use a method instead implies that there may be more complex things happening in the background and sideeffects altering the objects state. Compare `object.x = 10` to `object.setHorizontalPosition(10)`
 
 # Structure
 ## Size
