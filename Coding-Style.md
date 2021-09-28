@@ -51,7 +51,7 @@ Though `public` is the default, also mark properties as `public` if they are
 ## protected
 For protected properties use the Florin (ƒ) as a prefix. This way, you can create accessors with the same name but without the Florin.
 ## private
-Wherever possible, use the javascript notation (#) for private instance fields, don't use the private keyword. This way, you can create accessors with the same name but without the #. This notation is not fully supported yet by Firefox and TypeScript doesn't manage the use on static fields (as of 2/21). Also, the mutator will not collect these properties. Where necessary, use the `private` keyword and the Florin (ƒ) as a prefix, just as for protected properties.  
+Wherever possible, use the javascript notation (#) for private instance fields, don't use the private keyword. This way, you can create accessors with the same name but without the #. This notation is not fully supported yet by Firefox and TypeScript doesn't manage the use on static fields (as of 2/21).   Also, the mutator will not collect these properties! Where necessary, use the `private` keyword and the Florin (ƒ) as a prefix, just as for protected properties.  
 ## parameters
 See https://github.com/JirkaDellOro/FUDGE/wiki/Coding-Style#formal-parameters
 
