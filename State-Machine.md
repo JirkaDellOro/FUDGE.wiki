@@ -6,7 +6,7 @@ In a game, consider a non-player-character acting as a guard. This guard has a r
 state | action | trigger | transition | next state
 --- | --- | --- | --- | --- 
 IDLE | stand around snoozing | timeout | pickup weapon and extend range of perception | PATROL
- | | see or hear something closeby | prepare weapon and increase speed | CHASE 
+| |  | see or hear something closeby | prepare weapon and increase speed | CHASE 
 PATROL
 CHASE 
 
