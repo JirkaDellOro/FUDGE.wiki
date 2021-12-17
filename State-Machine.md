@@ -15,5 +15,8 @@ PATROL | stroll in front of gate | timeout | place weapon and decrease range of 
 CHASE | run towards the destination | timeout | decrease speed and set destination to gate | PATROL
 | | |  see or hear something elsewhere |  | CHASE 
 
+The states, actions and transitions are already depicted in the table above. The guard itself is a state machine, either an extension of the class StateMachine or an extension of ComponentStateMachine, which is itself an extension of ComponentScript, that gets attached to a node and control it.
 
-The states, actions and transitions are already depicted in the table above. The guard itself is a state machine, either an extension of the class StateMachine or a node with an extension of ComponentStateMachine, which is itself an extension of ComponentScript
+## Instructions
+FudgeAid implements a class StateMachineInstructions, which links functions to be executed as actions to a particular states and functions to be executed as transitions to a combination of two states. Given such a set of instructions, a state machine executes these functions depending on its current state or additionally to the state to transition to, when its methods `act` or `transit` are called. If no function is defined in the set for a particular state or transition, default methods are called that can also be defined.  
+The class StateMachineInstructions is agnostic to any state machine, so instruction sets could be used by different machines or a machine maybe fed with different instruction sets. The common use case expected though, is that the methods linked to are defined as static methods in the state machine. In order to manipulate an instance of that machine, it is passed to the method as a parameter.
