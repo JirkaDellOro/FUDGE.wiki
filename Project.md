@@ -9,7 +9,7 @@ The HTML-file may be opened in the FUDGE editor, serving the resources to the cr
 The editor also sets up a structure for coding consisting of a folder "Script" with the folders "Source" and "Build" and templates files within them. In Source, a configuration file for the typescript compiler is included. Running the compiler in this folder will create proper output to the Build-folder which is already linked to in the HTML file. Thus, creators can start coding right away.
 
 # Class Project
-The class Project manages the resources. For the internal resources, it loads files in json-format, parses them into simple javascript objects, deserializes those to FUDGE-objects and stores them. While doing so, it also loads the external resources referenced by these internal resources. An exception are the creators scripts, since they also need to be compiled, thus need to be loaded directly.
+The class `Project` manages the resources. For the internal resources, it loads files in json-format, parses them into simple javascript objects, deserializes those to FUDGE-objects and stores them. While doing so, it also loads the external resources referenced by these internal resources. An exception are the creators scripts, since they also need to be compiled, thus need to be loaded directly.
 
 
 
