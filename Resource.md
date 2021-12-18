@@ -10,4 +10,4 @@ It is often desirable to reuse a node with a complex setup or even a whole branc
 FUDGE automatically creates an id for each resource, which carries human readable information like the type of the resource and the time created. Instances of the resources refer to their source via this id. This way, changes to the resource can be transferred to the instance at runtime and vice versa. This feature is not implemented yet as of 12/2021.
 
 # Namespace-Registration
-FUDGE makes use of TypeScript namespaces. Defining resources via script in a namespace, requires FudgeCore to know that namespace. Register it to the Serializer.
+FUDGE makes use of TypeScript namespaces. Defining resources via script in a namespace, requires FudgeCore to know that namespace. Register it to the [Serializer](Serialization).
