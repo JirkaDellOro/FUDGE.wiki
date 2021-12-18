@@ -7,4 +7,7 @@ Using [[component]]s, standard resources like meshes, materials and sounds are t
 It is often desirable to reuse a node with a complex setup or even a whole branch in different locations of a scene. This can be achieved by registering it to FUDGE as a Graph. When instantiating a Graph, FUDGE copies the resource but the copy keeps a reference to the original. Thus, e.g. changes made to the original can be automatically transferred to the copies and vice versa. 
 
 # idResource
+FUDGE automatically creates an id for each resource, which carries human readable information like the type of the resource and the time created. Instances of the resources refer to their source via this id. This way, changes to the resource can be transferred to the instance at runtime and vice versa. This feature is not implemented yet as of 12/2021.
+
 # Namespace-Registration
+FUDGE makes use of TypeScript namespaces. Defining resources via script in a namespace, requires FudgeCore to know that namespace. Register it to the Serializer.
