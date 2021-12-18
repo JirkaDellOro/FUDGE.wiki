@@ -1,6 +1,9 @@
-**this page needs an update**
+A FUDGE project consist of multiple files of different categories. External resources are audio files, images, script files and so on. Internal resources are defined in json-files describing nodes, graphs, textures and the like, some of which point to external resources via the filename. Additionally, the FUDGE runtime libraries may be copied to the project in order for it not to become outdated or to run without an internet connection.
 
-A FUDGE project consist of all resources used for a specific application and the graphs providing configurations of those resources. Resources can be internal and external resources. 
+# HTML Project file
+At the center of a project there is an HTML-file which ties together the internal resources and the scripts to be used. In the project folder, there may be more than one of these files representing different setups. The FUDGE editor generates this file on creation of a new project and updates parts of it. However, manual changes can and should be done. If `autoview` is selected, the editor inserts a small script which sets up the graph selected, renders it and adds a simple interactive camera as used in the editor itself.
+
+d into resources used for a specific application and the graphs providing configurations of those resources. Resources can be internal and external resources. 
 
 - Internal Resources
 are defined within FUDGE like Material, Mesh, Shader, Coat, Graph, Sketch, Animation
