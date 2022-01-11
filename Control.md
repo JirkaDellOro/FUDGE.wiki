@@ -24,17 +24,16 @@ Output of the controller of the example. Red without changes, blue with the scal
 ![Differential](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Control_DIFFERENTIAL.svg)
 
 ## Polling vs Events
-...
+You may feed input to the controls either in constant intervals e.g. the game loop or when receiving input events from the users interaction.
+Similarly, you may poll the output of the controls in intervals, which may be the most common use case, or use the event system to call the appropriate functions in your code. Every time an input is set on a control, it dispatches an INPUT and an OUTPUT event with the appropriate values. Additionally, it dispatches output events at a given rate, the default of which is 0.
 
 # Axis
-
 Handles multiple controls as inputs and creates an output from that.  
 Axis calculates the output summing up the inputs and processing the result using its own settings.  
 
 ![Axis structure](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Axis.svg)
 
-Axis can be used to process other input devices such as just a keyboard,  
-by using the controllers as axes of input, even a joystick or something similar can be used as input
+Axis can be used to use various input devices to control the same dimension of interaction. Steering a car to the left in a game means turning the virtual steering wheel. This can be controlled by keyboard, mouse, joystick or a wheel controller. Instead of writing code for all this input devices to be used, you may want to create an axis for the virtual steering wheel which uses multiple controls fed by the different input devices.
 
 # Keyboard controls
 
