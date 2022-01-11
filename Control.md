@@ -1,32 +1,26 @@
 # Control 
 
-The class Control in FUDGE makes it easier to implement the user-interactions with the application.  
-Processes input signals of type number and generates an output signal of the same type.  
-Proportional, integral or differential mapping, an amplification factor and a linear damping / delay are used to process the input signal.  
+The class Control in FUDGE supports the implementation of user-interactions. An instance of the class processes input signals of type number and generates an output signal of the same type. Proportional, integral or differential mapping, an amplification factor and a linear damping / delay are used to process the input signal.  
 
 ![Control structure](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Control.svg)
 
 ## Control types  
-### Input
+The following diagrams display the effects of amplification and delay for the different control types.
+The input in this example switches only between the three values -1, 0 and 1, though any value is possible.
 
- Input from a control unit is only understood as being on or off from the computer,  
- if a key is pressed, the software gets the value 1 or the value 0 if the key is not pressed.  
- The input can be changed in advance if you would get different values on different inputs
-
- An example of an input that can have a negative value:
 ![Input](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Control_Input.svg)
 
 ### Proportional   
- The output simply follows the scaled and delayed input.  
- Output of the controller of the example. Red without changes, blue with the skailing of 2 and green with a delay of 1 sec (1000ms).
+The output simply follows the scaled and delayed input.  
+Output of the controller of the example. Red without changes, blue with the scaling of 2 and green with a delay of 1 sec (1000ms).
 ![Proporional](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Control_PROPORTIONAL.svg)
 ### Integral  
- The output value changes over time with a rate given by the scaled and delayed input.  
-Output of the controller of the example. Red without changes, blue with a skail of 0.25 and green with a delay of 1 sec (1000ms).
+The output value changes over time with a rate given by the scaled and delayed input.  
+Output of the controller of the example. Red without changes, blue with a scale of 0.25 and green with a delay of 1 sec (1000ms).
 ![Integral](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Control_INTEGRAL.svg)
 ### Differential  
- The output value reacts to changes of the scaled input and drops to 0 with given delay, if input remains constant.  
-Output of the controller of the example. Red without changes, blue with the skailing of 2 and green with a delay of 1 sec (1000ms).
+The output value reacts to changes of the scaled input and drops to 0 with given delay, if input remains constant.  
+Output of the controller of the example. Red without changes, blue with the scaling of 2 and green with a delay of 1 sec (1000ms).
 ![Differential](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Control_DIFFERENTIAL.svg)
 # Axis
 
