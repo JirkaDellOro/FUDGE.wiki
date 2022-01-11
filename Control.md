@@ -22,6 +22,10 @@ Output of the controller of the example. Red without changes, blue with a scale 
 The output value reacts to changes of the scaled input and drops to 0 with given delay, if input remains constant.  
 Output of the controller of the example. Red without changes, blue with the scaling of 2 and green with a delay of 1 sec (1000ms).
 ![Differential](https://github.com/JirkaDellOro/FUDGE/blob/DavidTest/Documentation/Design/Control_DIFFERENTIAL.svg)
+
+## Polling vs Events
+...
+
 # Axis
 
 Handles multiple controls as inputs and creates an output from that.  
