@@ -26,7 +26,7 @@
 1. [[User Interface Concepts]]
 1. [[User Interface Editor]]
 
-## NetWork
+## Net
 
 ## Physics
 ## Aid
