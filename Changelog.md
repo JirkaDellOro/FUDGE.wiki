@@ -5,4 +5,5 @@ There have been quite a few little games created with FUDGE, while FUDGE keeps e
 - the CompileShader task compiles the glsl files to ts files, controlled by the CompileShaders.json configuration file. Do not edit the ts files
 - the shaders have been consistently renamed using this scheme:  
   Prefix (Shader) + Algorithm (Lit, Flat, Gouraud, Phong, Pick, Matcap) + Textured (if applicable) 
+- Lit is the former UniColor
 - meshes do have a new inner representation now using classes Vertex, Face, Quad. Minor changes in project json files may be required.
