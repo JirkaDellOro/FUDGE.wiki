@@ -9,3 +9,6 @@ A standard way for this is to reuse objects, which is supported by FUDGE with th
 1. Try to hand back objects for recycling as much as possible. Be careful to make sure that the object is not referenced from anywhere else though!
 1. Do not rely on constructor parameters. If the recycler needs to create a new object, since it ran out of recycled ones, it does not know any parameters to call it with. Rather create an initializing method in that objects class and call that after retreiving the object from the Recylcer.
 1. In rare cases, you may also "borrow" one object from the recycler for use in very small scope. The recylcer will not remove it from its lists so you don't need to hand it back, when leaving scope. Be careful that there will be no references created to that object and no other object gets fetched from the recycler while the borrowed object is used!
+
+## RecycableArray
+FUDGE implements a class for recycling arrays of objects. Instead of frequently creating new arrays, which leaves formerly created ones to the garbage collector, RecycableArrays offers the methods on arrays with a length counter, that is independent of the real size of the arrays. This way, an array can be reused and treated like a new array, without allocating memory.  
