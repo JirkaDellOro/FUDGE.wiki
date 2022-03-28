@@ -19,3 +19,6 @@ A subclass may overwrite the creation of a mutator entirely yielding an object t
 
 # Mutation
 A mutable may mutate to reflect the contents of a given mutator. Instead of just copying the values into its own properties, it may check them first for validity or process required calculation. The standard mutation recurs through nested mutables.
+
+# Mutation of Graphs and GraphInstances
+Graphs and their instances listen to the mutate event and share mutation.
