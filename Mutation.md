@@ -21,4 +21,4 @@ A subclass may overwrite the creation of a mutator entirely yielding an object t
 A mutable may mutate to reflect the contents of a given mutator. Instead of just copying the values into its own properties, it may check them first for validity or process required calculation. The standard mutation recurs through nested mutables.
 
 # Mutation of Graphs and GraphInstances
-Graphs and their instances listen to the mutate event and share mutation.
+Graphs and their instances listen to the mutate event and share mutation. That means, mutating a graph reflects the mutation to all instances, and mutating an instance reflects the mutation to the graph and from there again to all instances. Directly manipulating a property does not reflect though, since the mutation system does not kick in, creating various options for creators to deal with graphs, their instances and the relationship between both. Suppress reflection alltogether by attaching an active ComponentGraphFilter to the root node.
