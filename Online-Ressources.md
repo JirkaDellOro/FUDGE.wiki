@@ -106,3 +106,10 @@ https://journal.artfuldev.com/unit-testing-node-applications-with-typescript-usi
 
 # Net
 https://webrtcforthecurious.com/docs/01-what-why-and-how/
+
+# Tracking
+https://hiukim.github.io/mind-ar-js-doc/
+https://trackingjs.com/
+https://ar-js-org.github.io/AR.js-Docs/
+https://google.github.io/mediapipe/
+https://www.inovex.de/de/blog/hand-tracking-mediapipe/
