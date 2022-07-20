@@ -3,6 +3,8 @@ FUDGE implements a simple light system. There are four types of light: ambient, 
 # Ambient
 This is purely diffuse light equally distributed in space without any direction, like on a day with overcast sky. The pivot matrix is ignored.
 
+<div align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Graph.svg"/></div>
+
 # Directional
 Parallel light without any attenuation or origin, like the sunlight on a cloudless day. Only the rotation of the pivot matrix is evaluated to define the direction.
 
