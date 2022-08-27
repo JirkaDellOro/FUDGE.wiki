@@ -34,8 +34,8 @@ However, since most of the courses at HFU focus on practical experience and exer
 - making it difficult to use these engines for teaching in an academic environment
 
 # What are the ingredients for FUDGE?
-- purely on modern technologies of development for the web
-- HTML, CSS, Javascript, TypeScript, Node.js, WebGL, JSON, NoSQL, WebAssembly, Electron, Cordova/PhoneGap, Golden Layout
+- pure modern technologies of development for the web
+- HTML, CSS, TypeScript, Node.js, WebGL, JSON, GLSL, Electron, Golden Layout
 
 # What are the main features of FUDGE?
 - visual scene-, mesh-, graphics- and animation-editor 
