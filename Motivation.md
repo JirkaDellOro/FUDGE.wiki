@@ -39,12 +39,13 @@ However, since most of the courses at HFU focus on practical experience and exer
 
 # What are the main features of FUDGE?
 - visual scene-, mesh-, graphics- and animation-editor 
-- to quickly create simple assets and structures within one environment (maybe even sound)
+- to quickly create simple assets and structures within one environment 
 - thus flattening the learning curve for beginners by modelling the structures that are later enhanced by increasingly complex scripting
 - human readable document formats allow to examine and manipulate data structures
 - support version control, code reviews and communication among students, teachers, developers
 - no separation of runtime and designtime data, games run right out of the source-repository
 - client- and server-components for network-gaming
+- running on low performance hardware
 
 # What is FUDGE not?
 - highly performant, overpowered
