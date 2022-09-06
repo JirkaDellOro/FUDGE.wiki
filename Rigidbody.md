@@ -10,9 +10,10 @@ The body is completely immoveable and no forces on it must be calculated. Use th
 ## Collider
 For ease of calculation, the physic engine uses shapes with simple mathematical definitions instead of complex meshes with a lot of vertices and edges. There is a set of shapes to chose from to define the body, most commonly to approximate the shape of the geometrical object. However, the body may represent a whole branch of geometry with one simple shape in the physics world, if appropriate. 
 
-The shapes are CUBE, SPHERE, CAPSULE, CYLINDER, CONE, PYRAMID
+The shapes are CUBE, SPHERE, CAPSULE, CYLINDER, CONE, PYRAMID. The shape CONVEX is supported by OIMO but completely untested in FUDGE at this point of time.
 
-_The shape CONVEX is supported by OIMO but completely untested in FUDGE._
+## mtxPivot
+The pivot matrix transforms the collider relative to the node, so the shapes may be further adjusted to fit. Beware that the transformation effecting the shape is the resulting transformation up to that node plus the pivot.
 
 ## Mass
 As the most fundamental physical property, the mass determines how the body reacts to forces. Given the same force exerted, a body with a small mass accelerates much faster than one with a large mass.
