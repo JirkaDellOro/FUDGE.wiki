@@ -14,3 +14,22 @@ The shapes are CUBE, SPHERE, CAPSULE, CYLINDER, CONE, PYRAMID
 
 _The shape CONVEX is supported by OIMO but completely untested in FUDGE._
 
+## Mass
+As the most fundamental physical property, the mass determines how the body reacts to forces. Given the same force exerted, a body with a small mass accelerates much faster than one with a large mass.
+
+## Restitution
+Is the ratio of the final to initial relative speed between two objects after they collide. A restitution of 1 would be a perfectly elastic bounce, whereas 0 would result in all energy being absorbed.
+
+## Friction
+Determines the friction of the surface of the body and goes into effect, when it slides on another body. The friction values of both surfaces must be considered.
+
+## DampTranslation
+Defines the energy loss during translation, approximating the resistance of a medium the body is travelling through.
+
+## DampRotation
+Defines the energy loss during rotation, approximating the resistance of a medium the body is spinning in.
+
+## EffectGravity
+
+ = this.effectGravity;
+      mutator.isTrigger = this.#isTrigger;
