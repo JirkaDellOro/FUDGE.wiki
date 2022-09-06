@@ -3,20 +3,22 @@ Many times, animations may easily be described by simple mathematical functions 
 # Time
 The term `time` refers to the controlling dimension for the animation in this system, since this is a common use case. However, the system is agnostic and other values may be put in as `time`.
 
-# Animation
-## -Key
+# System
+The animation system consists of various parts describing and controlling animations and interactions with them.
+
+## Key
 Describes a single value at a specific point in time. The value gets interpolated between keys according to the time along a cubic function. To define that function, the key also holds information about the slope at the time of the key.
 
-## AnimationSequence
+## Sequence
 Is basically an array of animation keys to describe a complex animation.
 
-## AnimationStructure
+## Structure
 Maps animation sequences to actual properties of a mutator (or a serialization at this point of time). 
 
-## AnimationLabel
+## Label
 A string defining a specific point of time that may. It can be used to start the animation at or jump to this point using a readable mark.
 
-## AnimationEvent
+## Event
 A specific point in time. When this point is passed while processing the animation, the animation system dispatches the event given.  
 
 ## Animation
