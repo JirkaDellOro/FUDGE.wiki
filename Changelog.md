@@ -1,11 +1,11 @@
 There have been quite a few little games created with FUDGE, while FUDGE keeps evolving. So in order to be able to get an older project up to date, this changelog, started in February 2022, should offer some help for creators. It will not reflect changes to the inner workings of FUDGE, but rather changes that require adaptions in the creators code or json files. Latest changes come first.
 
-March 2022
+# March 2022
 - GraphSync implemented 
 - A mutation of a GraphInstance using Mutators and mutate, mutates the original graph too
 - Changes to a GraphInstance set directily will not  
 
-February 2022
+# February 2022
 - the new shader system has been integrated from branch devJirka, it evolved from the bachelorthesis written by Luis Keck
 - the CompileShader task compiles the glsl files to ts files, controlled by the CompileShaders.json configuration file. Do not edit the ts files
 - the shaders have been consistently renamed using this scheme:  
