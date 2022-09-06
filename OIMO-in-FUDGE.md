@@ -8,7 +8,7 @@ When using physics, one creates a whole new world apart from the visible world o
 While the physics engines takes over a lot of calculation to help to create objects behaving naturally, it also takes over a lot of control. Everything must be setup carefully and well parameterized to keep it manageable for creators and to create a joyfull experience for users. Also, physical calculation can become exhaustive quickly, so it's crucial to understand some fundamentals to set up the physics world in an optimal way to help performance. 
 
 # Body Types
-Three types of bodys are available
+Three types of bodies are available
 ## STATIC
 The body is completely immoveable and no forces on it must be calculated. Use this type for objects that don't need to react to collisions or forces like floors and walls etc. Since those bodies don't need to be tested for collision against each other, using them reduces computational load drastically.
 ## DYNAMIC
