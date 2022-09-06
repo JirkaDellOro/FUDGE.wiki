@@ -33,4 +33,4 @@ Defines the energy loss during rotation, approximating the resistance of a mediu
 Defines if and to what extend a body is effected by gravity, which is a constant acceleration towards the negative Y-axis of the world and set to the standard value of Earths gravity of 9.81 m/s². A negative value would make the body fly.
 
 ## Trigger
-If the body is defined as a trigger, it won't react to forces or collisions, but a collision causes a trigger-event to be dispatched to the node. This is an easy way to define areas of various shapes to cause a reaction in the game to happen, if some body enters or leaves it.
+If the body is defined as a trigger, it won't react to forces or collisions, but a collision causes a trigger-event to be dispatched to the node. This is an easy way to define areas of various shapes to cause a reaction in the game to happen, when a body enters or leaves it.
