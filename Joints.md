@@ -1,0 +1,1 @@
+Joints link rigidbodies together and restrict their movement relative to each other in specific ways.
