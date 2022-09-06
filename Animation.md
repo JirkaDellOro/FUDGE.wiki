@@ -23,3 +23,6 @@ A specific point in time. When this point is passed while processing the animati
 
 ## Animation
 Bundles the structure, labels and events to a resource.
+
+# ComponentAnimator
+Can be used to attach an animation to a node to automatically mutate the values of other components according to the time and the animation.
