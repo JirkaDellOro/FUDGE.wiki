@@ -12,7 +12,7 @@ For ease of calculation, the physic engine uses shapes with simple mathematical 
 
 The shapes are CUBE, SPHERE, CAPSULE, CYLINDER, CONE, PYRAMID. The shape CONVEX is supported by OIMO but completely untested in FUDGE at this point of time.
 
-## mtxPivot
+## Pivot
 The pivot matrix transforms the collider relative to the node, so the shapes may be further adjusted to fit. Beware that the transformation effecting the shape is the resulting transformation up to that node plus the pivot.
 
 ## Mass
