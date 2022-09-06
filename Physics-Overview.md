@@ -8,3 +8,5 @@ When using physics, one creates a whole new world apart from the visible world o
 While the physics engines takes over a lot of calculation to help to create objects behaving naturally, it also takes over a lot of control. Everything must be setup carefully and well parameterized to keep it manageable for creators and to create a joyfull experience for users. Also, physical calculation can become exhaustive quickly, so it's crucial to understand some fundamentals to set up the physics world in an optimal way to help performance.  
 
 **All calculations are done in world coordinates!**
+
+It is possible to create multiple physics worlds. Since the methods are static, only one world is active at a time. To support multiple worlds, it is necessary to switch between them.
