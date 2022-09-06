@@ -1,4 +1,4 @@
-Besides working with collisions to effect bodies in the physics world, there are other means to control them.
+Besides working with collisions to effect bodies in the physics world, there are other means to control them. Keep in mind, that all calculations and definitions in physics are done in world space. The geometrical hierarchy of the graph is irrelevant. Use the world transformations of nodes, meshes and rigidbodies to apply the means below correctly.
 
 ## Transformation
 It's possible to set the position and orientation of a non-kinematic rigidbody using the corresponding commands of [ComponentRigidbody](Rigidbody). Since that means an impossible action in the real world, they should be used carefully and may cause unexpected results.
