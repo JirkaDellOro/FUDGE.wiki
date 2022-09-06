@@ -13,4 +13,14 @@ The rigidbodies can slide along one axis runnig through the anchor point between
 ## Revolute
 The rigidbodies can rotate against each other along one axis runnig through the anchor point between them, hence forming a hinge.
 
-##
+## Cylindrical
+Combines prismatic and revolute
+
+## Spherical
+Also known as ball and socket. The rigidbodies can freely rotate around the anchor point.
+
+## Universal
+Like spherical, but the torque transmits between the rigidbodies
+
+## Ragdoll
+Like spherical, but more restricted to simulate joints of skeletons.
