@@ -30,6 +30,6 @@ Defines the energy loss during translation, approximating the resistance of a me
 Defines the energy loss during rotation, approximating the resistance of a medium the body is spinning in.
 
 ## EffectGravity
-
+Defines if and to what extend a body is effected by gravity, which is a constant acceleration towards the negative Y-axis of the world and set to the standard value of Earths gravity of 9.81 m/s² 
  = this.effectGravity;
       mutator.isTrigger = this.#isTrigger;
