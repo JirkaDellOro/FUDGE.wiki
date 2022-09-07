@@ -25,19 +25,23 @@
 1. [[Debug]]
 1. [[Configuration]]
 
+## Physics
+1. [Overview](Physics-Overview)
+1. [[Rigidbody]]
+1. [[Mechanics]]
+1. [[Joints]] 
+
 ## UserInterface  
 1. [[User Interface Concepts]]
 1. [[User Interface Editor]]
 
 ## Net
+1. [[Server]]
+1. [[Client]]
 
-## Physics
-1. [Overview](Physics-Overview)
-1. [[Rigidbody]]
-1. [[Mechanics]]
-1. [[Joints]]
 ## Aid
 1. [[State Machine]]
+2. [[Sprite]]
 
 ## Troubleshooting
 1. [[Textures on Mac]]
