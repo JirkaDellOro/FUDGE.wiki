@@ -1,4 +1,4 @@
-![Joints]( !(https://www.researchgate.net/profile/Adam-Spiers-2/publication/277332478/figure/fig2/AS:571150359068673@1513184265859/Types-of-Mechanical-joints-a-b-Revolute-1DOF-R-either-arranged-as-a-rotator-a.png))
+<img src="https://www.researchgate.net/profile/Adam-Spiers-2/publication/277332478/figure/fig2/AS:571150359068673@1513184265859/Types-of-Mechanical-joints-a-b-Revolute-1DOF-R-either-arranged-as-a-rotator-a.png"/>
 
 Joints link rigidbodies together and restrict their movement relative to each other to specific degrees of freedom and ranges. Additionally, they define spring and damping forces to lead the bodies into resting positions and also forces breaking the joint when limits are exceeded.
 
