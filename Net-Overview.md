@@ -8,7 +8,7 @@ on the other hand is based on UDP, which provides much faster data transport, bu
 # Topology
 
 ## 1. Websocket to server only
-This is the minimal setup. Each client establishes a websocket connection to the server. Messages can then travel from each client to the server, and from the server to each client. The server also routes messages from on client to a specific other client or broadcasts that message to all.  
+This is the minimal setup. Each client establishes a websocket connection to the server. Messages can then travel from each client to the server, and from the server to each client. The server also routes messages from on client to a specific other client or broadcasts that message to all. 
 
 ## 2. Websocket to server and WebRTC mesh
 In addition to 1. The server acts as so called signalling server and manages the establishment of WebRTC connections between the clients. In a mesh, each client is connected to each other client, so the number of connections increases exponentially with the number of clients.
@@ -19,3 +19,4 @@ In addition to 1. The server acts as so called signalling server and manages the
 The server can be extended to host application specific information and do calculations that the clients then don't need to. This way the server has reliable data for all clients and code is not public.
 
 ## 4. Websocket to server and WebRTC to client host
+A client can also serve as a host. This way, logic specific to the host can be tied closer to game logic and additional programming may be reduced. A clients request to the host by Websockets travels via the server and the answer too, so there may be quite some lag. For fast paced games, the client host should connect to the other clients via WebRTC. Since there is only one WebRTC connection for each client besides the host, the number of connections increases linearly.
