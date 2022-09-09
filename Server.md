@@ -1,1 +1,2 @@
-FudgeServer
+# FudgeServer
+FudgeServer is a script for node.js that contains all fundamentally necessary logic to setup the network infrastructure, dispatch messages and manage so called "rooms", which are groups of connections to separate e.g. game instances. The server may run as localhost on a single machine for testing or on some machine in the network.
