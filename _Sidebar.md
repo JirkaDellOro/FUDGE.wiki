@@ -37,6 +37,7 @@
 
 ## Net
 1. [Overview](Net-Overview)
+1. [[Message]]
 1. [[Server]]
 1. [[Client]]
 
