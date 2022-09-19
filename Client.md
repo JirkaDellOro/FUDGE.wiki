@@ -1,0 +1,3 @@
+FudgeClient is a browser script that handles the communication with FudgeServer and the other clients. Most of the script takes care of the setup of WebRTC connections with the other clients, mediated by FudgeServer acting as the signalling server. For ingame communication though, FudgeClient implements the functionality to dispatch [[Message]]s into the network and receive those. 
+
+When dispatching a message, FudgeClient adds the clients source id, the id of the room it is connected to and the timestamp to the message. Depending on the `route` and `idTarget` of the message, the clients sends the message to the server via WebSocket or to on or more other clients via WebRTC.
