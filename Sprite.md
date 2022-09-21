@@ -1,0 +1,1 @@
+This article describes a temporary implementation in FudgeAid. Sprites should be controlled by the [[Animation]] [[Component]] at a later stage.
