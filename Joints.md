@@ -5,21 +5,22 @@ Joints are extensions of [[Component]], so they are actually attached to nodes t
 # Types
 
 ## Prismatic
-The rigidbodies can slide along one axis runnig through the anchor point between them.
+The rigidbodies can slide along one axis runnig through the anchor point between them. (c)
 
 ## Revolute
-The rigidbodies can rotate against each other along one axis runnig through the anchor point between them, hence forming a hinge or simply a wheel spinning on an axle.
+The rigidbodies can rotate against each other along one axis runnig through the anchor point between them, hence forming a hinge or simply a wheel spinning on an axle. (a, b)
 
 ## Spherical
-Also known as ball and socket. The rigidbodies can freely rotate around the anchor point.
+Also known as ball and socket. The rigidbodies can freely rotate around the anchor point. (e)
 
 ## Universal
-Like spherical, but the torque transmits between the rigidbodies.
+Like spherical, but the torque transmits between the rigidbodies.(d)
 
-<figure>
- <img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Joints.jpg"/>
- <figcaption>Test</figcaption>
-</figure>
+<img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Joints.jpg"/>  
+<br/>
+<sub>Source: https://www.researchgate.net/publication/277332478_State_of_the_Art_in_Prosthetic_Wrists_Commercial_and_Research_Devices.<br/>
+Permission granted by Dr. Ad Spiers</sub>
+
 
 ## Welding
 The rigidbodies are welded together at the anchor point. No movement between them.
