@@ -4,17 +4,11 @@ Joints are extensions of [[Component]], so they are actually attached to nodes t
 
 # Types
 
-## Welding
-The rigidbodies are welded together at the anchor point. No movement between them.
-
 ## Prismatic
 The rigidbodies can slide along one axis runnig through the anchor point between them.
 
 ## Revolute
 The rigidbodies can rotate against each other along one axis runnig through the anchor point between them, hence forming a hinge or simply a wheel spinning on an axle.
-
-## Cylindrical
-Combines prismatic and revolute
 
 ## Spherical
 Also known as ball and socket. The rigidbodies can freely rotate around the anchor point.
@@ -22,5 +16,17 @@ Also known as ball and socket. The rigidbodies can freely rotate around the anch
 ## Universal
 Like spherical, but the torque transmits between the rigidbodies.
 
+<figure>
+ <img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Joints.jpg"/>
+ <figcaption>Test</figcaption>
+</figure>
+
+## Welding
+The rigidbodies are welded together at the anchor point. No movement between them.
+
+## Cylindrical
+Combines prismatic and revolute
+
 ## Ragdoll
 Like spherical, but more restricted to simulate joints of skeletons.
+
