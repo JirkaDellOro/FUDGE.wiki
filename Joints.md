@@ -26,7 +26,7 @@ Permission granted by Dr. Ad Spiers</sub>
 The rigidbodies are welded together at the anchor point. No movement between them.
 
 ## Cylindrical
-Combines prismatic and revolute
+Combines prismatic and revolute, picture a cogwheel that can spin and slide on an axle.
 
 ## Ragdoll
 Like spherical, but more restricted to simulate joints of skeletons.
