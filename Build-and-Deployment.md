@@ -1,6 +1,6 @@
 # Build and Deployment Automation
 
-After a new version of FUDGE is released, a build and deployment GitHub Actionis triggered automatically through a . This action automates the process of building and deploying FUDGE. The workflow file for this action can be found in the repository under the .github/workflows folder.
+After a new version of FUDGE is released, a build and deployment GitHub Action is triggered automatically. This action automates the process of building and deploying FUDGE. The workflow file for this action can be found in the repository under the .github/workflows folder.
 
 ## Steps Overview
 Here is a schematic overview of the steps involved in the build and deployment process:
