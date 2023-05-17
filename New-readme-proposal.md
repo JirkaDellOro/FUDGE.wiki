@@ -18,16 +18,20 @@ To start creating with FUDGE, follow these steps:
 
 ## Installation
 
-1. Clone this repository or download the zip file and unpack it to a location of your choice on your computer.
-2. Install the required node modules by running `npm install` in a terminal within the FUDGE folder or by invoking `install.bat`.
+_(Editor's note: Node.js is needed to install and run FUDGE. TypeScript is kind of needed (could als use JavaScript...) to create custom scripts)_
+1. Head over to [Releases](https://github.com/JirkaDellOro/FUDGE/releases) and download the latest version of `fudge.zip`.
+2. Unpack the `fudge.zip` file to a location of your choice on your computer.
+3. Install the required node modules by running `npm install` in a terminal within the folder containing FUGDE or by invoking `install.bat` (on Windows).
+
+Or alternatively clone this repository and proceed with step 3.
 
 ## Start
 
-To start the FUDGE editor, you have multiple options:
+To start the FUDGE editor _(Editor's note: FUDGE already means editor?)_, you have multiple options:
 
 - Type `electron Editor/Electron` in the terminal.
 - Run `npm run-script run` in the terminal.
-- Double-click the `FUDGE.bat` file.
+- Double-click the `FUDGE.bat` file (on Windows).
 
 ![FUDGE Editor](https://JirkaDellOro.github.io/FUDGE/Miscellaneous/Screenshots/Editor.png)
 
@@ -35,7 +39,7 @@ Once you have the editor up and running, you can start creating assets in the pr
 
 If you prefer to start without the editor, you can include the script `FudgeCore.js` in the head of your HTML page for a minimal setup. Check out this [example of a minimal scene on CodePen](https://codepen.io/JirkaDellOro/pen/VwzveRP) to see how to set it up.
 
-# Learn
+# Learn More
 
 To learn more about FUDGE, explore the following resources:
 
@@ -95,3 +99,46 @@ Contains programs to test the functionality of various components of FUDGE separ
 ## Miscellaneous
 
 A collection of various other documents and resources, including unmaintained experiments from developers who worked on FUDGE and thesis documents about aspects of FUDGE that former students graduated with.
+
+# Call for papers
+## ToDo
+- Cameratransformation, Axonometry
+- Diegetic User-Interface
+- Grapheditor/Wiring for Shader and Animation
+- Importer for standard file formats
+- Runtime-Recording for Replay
+- Undo/Rollback
+- Selection-Sets to store temporary Groups
+- Advanced texturing
+- Input-Manager  
+- Graphic Feedback/Feedforward in RenderView
+- Image-Tracking
+- Pathfinding System
+- Procedural 3D-Assets
+
+## In Progress
+- Light and Shadow
+
+## Done  
+
+| Name               | Area                              |
+|--------------------|-----------------------------------|
+| Robel Teklezgi     | Foundation WebGL/Angular/Electron |
+| Jascha Karagöl     | Foundation Scenetree              |
+| Kathrin Fuhrer     | AR-Core with FUDGE and Electron   |
+| Lukas Scheuerle    | Sketch- and Animation System      |
+| Thomas Dorner      | Foundation Audio                  |
+| Falco Böhnke       | Net-Components                    |
+| Monika Galkewitsch | UI-Components                     |
+| Lea Stegk          | UI-Design                         |
+| Elke Scherffius    | Tutorials                         |
+| Marko Fehrenbach   | Physics                           |
+| Jonas Plotzky      | Particlesystem                    |
+| Robin Schwab       | Modeller                          |
+| Luis Keck          | Shader-System                     |
+| Marius König       | Integration Golden Layout 2       |
+| Moritz Beaugrand   | Terrain                           |
+| Matthias Roming    | Skeleton System & glTF Importer   |
+| Jonas Plotzky      | Particle & Animation Editor       |
+| Matthias Roming      | Skeletal Animation |
+| Valentin Schnidtberger | VR Components |
