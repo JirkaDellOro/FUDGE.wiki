@@ -39,7 +39,7 @@ Once you have the editor up and running, you can start creating assets in the pr
 
 If you prefer to start without the editor, you can include the script `FudgeCore.js` in the head of your HTML page for a minimal setup. Check out this [example of a minimal scene on CodePen](https://codepen.io/JirkaDellOro/pen/VwzveRP) to see how to set it up.
 
-# Learn More
+# Resources
 
 To learn more about FUDGE, explore the following resources:
 
@@ -51,7 +51,7 @@ Browse through the [Wiki](https://github.com/JirkaDellOro/FUDGE/wiki) to gain an
 
 Explore the tests to examine isolated functionalities of FUDGE and see code in action. Run your local clone with a local server or visit the [Test](https://JirkaDellOro.github.io/FUDGE/Test) page.
 
-## References
+## Documentation
 
 Refer to the following documentation and references for in-depth information about different modules of FUDGE:
 
