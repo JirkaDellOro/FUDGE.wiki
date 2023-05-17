@@ -62,7 +62,7 @@ Refer to the following documentation and references for in-depth information abo
 - [FudgeServer](https://jirkadelloro.github.io/FUDGE/Documentation/Reference/Net/index.html)
 - [FudgeClient](https://JirkaDellOro.github.io/FUDGE/Documentation/Reference/Net/modules/FudgeNet.html)
 
-# Folders
+# Overview
 
 FUDGE repository consists of the following folders:
 
