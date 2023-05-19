@@ -23,7 +23,9 @@ _(Editor's note: Node.js is needed to install and run FUDGE. TypeScript is kind 
 2. Unpack the `fudge.zip` file to a location of your choice on your computer.
 3. Install the required node modules by running `npm install` in a terminal within the folder containing FUGDE or by invoking `install.bat` (on Windows).
 
-Or alternatively clone this repository and proceed with step 3.
+Or alternatively clone this repository and proceed with step 3. If you don't need the whole history of the repository you can use the `depth` parameter while cloning:
+
+```git clone --depth=1 https://github.com/JirkaDellOro/FUDGE.git```
 
 ## Start
 
