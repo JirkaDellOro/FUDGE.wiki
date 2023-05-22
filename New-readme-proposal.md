@@ -4,8 +4,6 @@
 
 FUDGE is a lightweight open-source game engine and editor created for educating students in an academic environment in the field of design and development of games and highly interactive applications. It may also be used as a rapid prototyping tool to easily convey and evaluate ideas for applications and games, as well as a tool to create educational games.
 
-FUDGE offers a range of features and capabilities that enable you to bring your game ideas to life. Whether you're a student learning game development or an experienced developer, FUDGE provides a versatile and intuitive environment for creating interactive experiences.
-
 Check out these examples to see what can be achieved with FUDGE:
 
 - [GameZone](http://games.dm.hs-furtwangen.de/GameZone/): Visit the GameZone to explore a selection of applications created by students using FUDGE. You can filter for "FUDGE" in the technology dropdown to see FUDGE-powered projects.
@@ -30,7 +28,7 @@ git clone --depth=1 https://github.com/JirkaDellOro/FUDGE.git
 
 ## Start
 
-To start the FUDGE editor _(Editor's note: FUDGE already means editor?)_, you have multiple options:
+To start the FUDGE editor, you have multiple options:
 
 - Type `electron Editor/Electron` in the terminal.
 - Run `npm run-script run` in the terminal.
