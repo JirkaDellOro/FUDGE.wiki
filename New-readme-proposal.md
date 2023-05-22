@@ -21,7 +21,7 @@ To start creating with FUDGE, follow these steps:
 _(Editor's note: Node.js is needed to install and run FUDGE. TypeScript is kind of needed (could als use JavaScript...) to create custom scripts)_
 1. Head over to [Releases](https://github.com/JirkaDellOro/FUDGE/releases) and download the latest version of `fudge.zip`.
 2. Unpack the `fudge.zip` file to a location of your choice on your computer.
-3. Install the required node modules by running `npm install` in a terminal within the folder containing FUGDE or by invoking `install.bat` (on Windows).
+3. Install the required node modules to run fudge by running `npm install --omit=dev` in a terminal within the folder containing FUGDE or by invoking `install.bat` (on Windows).
 
 Or alternatively clone this repository and proceed with step 3. If you don't need the whole history of the repository you can use the `depth` parameter while cloning to reduce the download size:
 ```
