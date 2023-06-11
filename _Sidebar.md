@@ -43,7 +43,6 @@
 
 ## Aid
 1. [[State Machine]]
-2. [[Sprite]]
 
 ## Troubleshooting
 1. [[Textures on Mac]]
